@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Шляхта — книга родової пам’яті</title>
+<meta name="description" content="Іменні справи шляхти та дворянства. Пошук за прізвищем, архівні шифри та першоджерела у цифровій книзі родової пам’яті.">
+<link rel="icon" href="emblem.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="genealogist-study.webp" media="(min-width: 661px)">
+<link rel="preload" as="image" href="genealogist-study-mobile.webp" media="(max-width: 660px)">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="room.css?v=index-title">
+</head>
+<body>
+<svg class="icon-defs" aria-hidden="true"><defs>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5C8 2 3 3 2 4v15c3-2 7-2 10 0 3-2 7-2 10 0V4c-3-2-7-2-10 1Zm0 0v14"/></symbol>
+<symbol id="i-mark" viewBox="0 0 24 24"><path d="M6 3h12v19l-6-4-6 4Z"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="1"/><path d="M15 8V3H3v13h5"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+<symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3m13 0a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/></symbol>
+<symbol id="i-silent" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3m13 1 5 5m0-5-5 5"/></symbol>
+<symbol id="i-lamp" viewBox="0 0 24 24"><path d="M7 3h10l4 10H3L7 3Zm5 10v8m-5 0h10m1-8v4"/></symbol>
+</defs></svg>
+<div class="room-scene" id="roomScene">
+ <div class="room-world">
+  <div class="room-photo" aria-hidden="true"></div>
+  <div class="lamp-glow" aria-hidden="true"><span></span></div>
+  <button class="lamp-spot" id="lampSpot" type="button" aria-label="Настільна лампа" aria-pressed="true"><span>Лампа</span></button>
+  <button class="closed-ledger" id="closedLedger" type="button" aria-label="Відкрити книгу «Дворянська справа»" aria-controls="readingRoom">
+   <span class="ledger-plate" aria-hidden="true">
+    <span class="ledger-board"></span>
+    <span class="ledger-paper"><span class="ledger-leaf-title">Іменний<br>покажчик</span></span>
+    <span class="ledger-fore-edge"></span><span class="ledger-side-edge"></span>
+    <span class="ledger-spine">
+     <span style="--strip:0;--shade:#09150c96"></span><span style="--strip:1;--shade:#09150c83"></span><span style="--strip:2;--shade:#09150c70"></span>
+     <span style="--strip:3;--shade:#09150c5a"></span><span style="--strip:4;--shade:#1c291858"></span><span style="--strip:5;--shade:#29341b3a"></span>
+     <span style="--strip:6;--shade:#49512a28"></span><span style="--strip:7;--shade:#83754823"></span><span style="--strip:8;--shade:#a394602b"></span>
+     <span style="--strip:9;--shade:#877f4226"></span><span style="--strip:10;--shade:#5c633224"></span><span style="--strip:11;--shade:#23331a2d"></span>
+    </span>
+    <span class="ledger-cover"><span class="ledger-face"><span class="ledger-stamp">❦</span><span class="ledger-title">Дворянська<br>справа</span></span><span class="ledger-lining"></span></span>
+   </span>
+  </button>
+ </div>
+</div>
+<a class="skip" href="#search" id="skipSearch">Перейти до пошуку</a>
+<header class="site-header">
+ <a class="brand" href="./" aria-label="Шляхта — головна"><img src="emblem.svg" alt=""><span>Шляхта<small>КНИГА РОДОВОЇ ПАМ’ЯТІ</small></span></a>
+ <nav aria-label="Головна навігація"><button class="nav-link active" id="catalogNav">Каталог справ</button><button class="nav-link" data-dialog="archives">Архіви та фонди</button><button class="nav-link" data-dialog="about">Про проєкт</button></nav>
+ <div class="room-header-actions">
+  <button class="lamp-switch" id="lampSwitch" type="button" aria-label="Настільна лампа" aria-pressed="true"><svg aria-hidden="true"><use href="#i-lamp"/></svg><span>Лампа</span></button>
+  <button class="saved-nav" id="savedNav" aria-label="Мої закладки"><svg aria-hidden="true"><use href="#i-mark"/></svg><span>Мої закладки</span><b id="savedCount">0</b></button>
+ </div>
+</header>
+<main>
+ <section class="room-landing" id="roomLanding" aria-labelledby="roomTitle">
+  <div class="room-heading"><h1 id="roomTitle">Кімната генеалога</h1><p>Архівні справи шляхетських і дворянських родів</p></div>
+  <div class="room-entrance"><button id="openRoomButton" type="button" aria-controls="readingRoom"><svg aria-hidden="true"><use href="#i-book"/></svg>Відкрити книгу</button><p>Натисніть на обкладинку або прокрутіть униз</p></div>
+ </section>
+ <div class="reading-room" id="readingRoom" hidden>
+ <div class="reading-heading"><h1 id="readingTitle" tabindex="-1">Дворянська справа</h1><button class="close-book" id="closeBook" type="button"><svg aria-hidden="true"><use href="#i-close"/></svg>Закрити книгу</button></div>
+ <section class="search-bar" aria-label="Пошук у каталозі">
+  <div class="search-input"><svg><use href="#i-search"/></svg><input id="search" type="search" placeholder="Прізвище, ім’я або архівний шифр…" autocomplete="off" aria-label="Прізвище, ім’я або архівний шифр"><kbd>/</kbd></div>
+  <label class="archive-select"><span class="sr-only">Архів</span><select id="archiveFilter"><option value="">Усі архіви в каталозі</option><option value="dako">Київська область · ДАКО</option><option value="dazho">Житомирська область · ДАЖО</option><option value="dacho">Чернігівська область · ДАЧО</option><option value="dahmo">Хмельницька область · ДАХмО</option><option value="dapo">Полтавська область · ДАПО</option><option value="daho">Харківська область · ДАХО</option><option value="daark">Автономна Республіка Крим · ДААРК</option><option value="dakherson">Херсонська область · ДАХО</option><option value="cdiak">Історичний архів у Києві · ЦДІАК</option><option value="cdial">Історичний архів у Львові · ЦДІАЛ</option><option value="anrm">Національний архів Молдови · НАРМ</option></select></label>
+  <button class="search-button" id="searchButton">Знайти справу</button>
+ </section>
+ <div class="reading-toolbar">
+  <div class="catalog-tools"><div><span class="catalog-total" id="resultCount" role="status">Завантажуємо каталог…</span><span class="separator">/</span><button id="coverageButton" data-dialog="archives">Покриття колекції</button></div><div class="view-controls"><button id="bookView" class="view-button selected" aria-label="Вигляд книги" aria-pressed="true"><svg><use href="#i-book"/></svg>Книга</button><button id="listView" class="view-button" aria-label="Вигляд списку" aria-pressed="false"><svg><use href="#i-grid"/></svg>Список</button></div></div>
+  <div class="data-filters"><label for="verificationFilter">Джерела<select id="verificationFilter"><option value="">Усі джерела</option><option value="primary">Архівні каталоги й описи</option><option value="transcription">Опубліковані покажчики</option><option value="scan">Скани описів</option></select></label><label for="kindFilter">Тип запису<select id="kindFilter"><option value="">Усі матеріали</option><option value="personal">Іменні та родові справи</option><option value="reference">Довідкові матеріали</option><option value="unknown">Інші архівні справи</option></select></label></div>
+ </div>
+ <section class="desk" aria-label="Книга архівних справ">
+  <div class="book-wrap" id="bookWrap">
+   <div class="book-cover" aria-hidden="true"></div>
+   <div class="page-edges left-edges" aria-hidden="true"></div>
+   <div class="page-edges right-edges" aria-hidden="true"></div>
+   <div class="book-binding" aria-hidden="true"></div>
+   <div class="book" id="book">
+    <section class="page index-page" id="indexPage" aria-labelledby="indexTitle">
+     <div class="running-head"><span>ІМЕННИЙ ПОКАЖЧИК</span><span>ШЛЯХТА</span></div>
+     <div class="index-heading"><h2 id="indexTitle" tabindex="-1">Іменний покажчик</h2><span class="small-ornament" aria-hidden="true">❧</span></div>
+     <div class="alphabet" id="alphabet" aria-label="Перша літера прізвища"></div>
+     <div class="index-list" id="indexList" aria-live="polite"><p class="empty">Завантажуємо архівні записи…</p></div>
+     <div class="index-bottom"><button id="prevIndex" class="chevron-button" aria-label="Попередня сторінка покажчика"><span class="chevron left"></span></button><span id="indexPagination">Сторінка 1</span><button id="nextIndex" class="chevron-button" aria-label="Наступна сторінка покажчика"><span class="chevron right"></span></button></div>
+     <p class="page-footnote">Оберіть ім’я, щоб відкрити архівну справу.</p>
+     <span class="page-grip page-grip-left" aria-hidden="true"></span>
+    </section>
+    <div class="case-stack" id="caseStack">
+     <article class="page case-page" id="casePage" aria-label="Картка архівної справи"></article>
+     <article class="page case-page title-sheet" id="titlePage" aria-labelledby="titleSheetHeading" hidden>
+      <div class="title-sheet-content">
+       <p class="title-imprint">Дворянська справа</p>
+       <img class="engraving" src="tree.svg" alt="" draggable="false">
+       <h2 id="titleSheetHeading" tabindex="-1">Іменний<br>покажчик</h2>
+       <p class="title-subtitle">Шляхетські й дворянські роди</p>
+       <button id="turnTitle" type="button">Перегорнути сторінку</button>
+      </div>
+      <p class="title-corner-tip">Потягніть за кутик</p>
+      <span class="page-grip" aria-hidden="true"></span>
+     </article>
+    </div>
+    <div class="book-spine" aria-hidden="true"></div>
+   </div>
+   <div class="book-tabs"><button class="book-tab burgundy" id="tabAll" aria-label="Усі прізвища">А–Я</button><button class="book-tab olive" id="tabSaved" aria-label="Збережені справи"><svg><use href="#i-mark"/></svg></button></div>
+  </div>
+  <div class="under-book"><button id="bookSoundToggle" class="book-sound" type="button" aria-label="Звук перегортання" aria-pressed="true"><svg aria-hidden="true"><use href="#i-sound"/></svg>Звук</button><div class="turn-controls"><button id="previousCase"><span class="chevron left"></span><span id="previousCaseLabel">Попередня справа</span></button><span class="turn-divider"></span><button id="nextCase">Наступна справа<span class="chevron right"></span></button></div></div>
+  <audio id="bookSound" preload="auto" src="page-turn.wav"></audio>
+ </section>
+ <footer><p><strong id="totalStat">31 362</strong> записи · <strong id="archivesStat">11</strong> архівів</p><button data-dialog="sources">Джерела каталогу</button><button data-dialog="about">Як працювати з книгою</button></footer>
+ </div>
+</main>
+<dialog id="infoDialog" aria-labelledby="dialogTitle"><div class="dialog-head"><div><span class="tiny-label">КНИГА РОДОВОЇ ПАМ’ЯТІ</span><h2 id="dialogTitle"></h2></div><button id="closeDialog" class="icon-button" aria-label="Закрити вікно"><svg><use href="#i-close"/></svg></button></div><div id="dialogBody"></div></dialog>
+<div id="toast" class="toast" role="status"></div>
+<noscript><p class="noscript">Для пошуку увімкніть виконання сценаріїв у браузері.</p></noscript>
+<script type="module" src="app.js?v=index-title"></script>
+</body></html>

@@ -1,0 +1,29 @@
+{
+  "records": 31362,
+  "updated": "2026-11-26",
+  "language": "uk",
+  "archives": {
+    "dako": 15524,
+    "dapo": 26,
+    "dahmo": 7999,
+    "dazho": 6706,
+    "cdial": 48,
+    "dacho": 738,
+    "cdiak": 90,
+    "daho": 58,
+    "anrm": 73,
+    "dakherson": 21,
+    "daark": 79
+  },
+  "verification": {
+    "official": 15594,
+    "scan": 583,
+    "transcription": 14408,
+    "pdf": 777
+  },
+  "kinds": {
+    "personal": 27909,
+    "reference": 3448,
+    "unknown": 5
+  }
+}
