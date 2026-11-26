@@ -39,38 +39,11 @@
   inherits: true;
   initial-value: 0;
 }
-.book-wrap { --book-progress: 0; --paper-depth: 37px; }
-.page-edges {
-  position: absolute;
-  top: calc(100% - 1px);
-  height: calc(5px + var(--paper-depth) * var(--paper-share));
-  z-index: -1;
-  pointer-events: none;
-  border: 1px solid #9c8059;
-  border-top: 0;
-  background:
-    linear-gradient(90deg, #6b4e3326, transparent 10% 90%, #6b4e333b),
-    repeating-linear-gradient(0deg, #bdab83 0 1px, #e1d0a9 1px 2px, #d0bb92 2px 3px);
-  box-shadow: 0 4px 0 1px #56362a, 0 14px 18px -5px #1b100cdb;
-}
-.left-edges {
-  --paper-share: var(--book-progress);
-  left: -3px;
-  right: 50%;
-  border-radius: 0 0 2px 7px;
-}
-.right-edges {
-  --paper-share: calc(1 - var(--book-progress));
-  left: 50%;
-  right: -3px;
-  border-radius: 0 0 7px 2px;
-}
-.book-wrap:has(.list-mode) .page-edges { height: 5px; }
+.book-wrap { --book-progress: 0; }
 .under-book { padding-top: 58px; }
 .under-book .book-sound { display: inline-flex; align-items: center; gap: 6px; min-height: 34px; }
 .book-sound svg { width: 17px; height: 17px; }
 @media (max-width: 660px) {
-  .book-wrap { --paper-depth: 27px; }
   .under-book { padding-top: 47px; }
   .under-book .turn-controls { order: -1; }
   .under-book .book-sound { min-height: 44px; }

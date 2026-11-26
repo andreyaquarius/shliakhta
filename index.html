@@ -7,8 +7,8 @@
 <link rel="icon" href="emblem.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="genealogist-study.webp" media="(min-width: 661px)">
 <link rel="preload" as="image" href="genealogist-study-mobile.webp" media="(max-width: 660px)">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="room.css?v=index-title">
+<link rel="stylesheet" href="style.css?v=book-binding">
+<link rel="stylesheet" href="room.css?v=magnifier-handle">
 </head>
 <body>
 <svg class="icon-defs" aria-hidden="true"><defs>
@@ -70,11 +70,25 @@
  </div>
  <section class="desk" aria-label="Книга архівних справ">
   <div class="book-wrap" id="bookWrap">
-   <div class="book-cover" aria-hidden="true"></div>
-   <div class="page-edges left-edges" aria-hidden="true"></div>
-   <div class="page-edges right-edges" aria-hidden="true"></div>
-   <div class="book-binding" aria-hidden="true"></div>
-   <div class="book" id="book">
+   <div class="book-structure" aria-hidden="true">
+    <span class="spine-leather"></span>
+    <div class="book-block book-block-left">
+     <span class="book-cover"></span>
+     <span class="page-fore"></span>
+     <span class="page-head"></span>
+     <span class="page-tail"></span>
+    </div>
+    <div class="book-block book-block-right">
+     <span class="book-cover"></span>
+     <span class="page-fore"></span>
+     <span class="page-head"></span>
+     <span class="page-tail"></span>
+    </div>
+    <span class="spine-head"></span>
+    <span class="binding-tail"></span>
+    <span class="sewn-fold"></span>
+   </div>
+   <div class="book" id="book" tabindex="-1">
     <section class="page index-page" id="indexPage" aria-labelledby="indexTitle">
      <div class="running-head"><span>ІМЕННИЙ ПОКАЖЧИК</span><span>ШЛЯХТА</span></div>
      <div class="index-heading"><h2 id="indexTitle" tabindex="-1">Іменний покажчик</h2><span class="small-ornament" aria-hidden="true">❧</span></div>
@@ -102,14 +116,24 @@
    </div>
    <div class="book-tabs"><button class="book-tab burgundy" id="tabAll" aria-label="Усі прізвища">А–Я</button><button class="book-tab olive" id="tabSaved" aria-label="Збережені справи"><svg><use href="#i-mark"/></svg></button></div>
   </div>
+  <button class="desk-magnifier" id="magnifierToggle" type="button" aria-label="Лупа" aria-pressed="false">
+   <span class="desk-magnifier-label">Взяти лупу</span>
+   <span class="desk-magnifier-prop"><img src="desk-magnifier.webp" alt="" width="900" height="600" draggable="false"><span class="desk-magnifier-handle" aria-hidden="true"></span></span>
+  </button>
+  <button class="magnifier-return" id="magnifierReturn" type="button" hidden>Покласти лупу</button>
   <div class="under-book"><button id="bookSoundToggle" class="book-sound" type="button" aria-label="Звук перегортання" aria-pressed="true"><svg aria-hidden="true"><use href="#i-sound"/></svg>Звук</button><div class="turn-controls"><button id="previousCase"><span class="chevron left"></span><span id="previousCaseLabel">Попередня справа</span></button><span class="turn-divider"></span><button id="nextCase">Наступна справа<span class="chevron right"></span></button></div></div>
   <audio id="bookSound" preload="auto" src="page-turn.wav"></audio>
  </section>
+ <div class="book-magnifier" id="bookMagnifier" aria-hidden="true" hidden>
+  <div class="magnifier-glass"></div>
+  <img src="desk-magnifier.webp" alt="" width="900" height="600" draggable="false">
+  <span class="magnifier-handle"></span>
+ </div>
  <footer><p><strong id="totalStat">31 362</strong> записи · <strong id="archivesStat">11</strong> архівів</p><button data-dialog="sources">Джерела каталогу</button><button data-dialog="about">Як працювати з книгою</button></footer>
  </div>
 </main>
 <dialog id="infoDialog" aria-labelledby="dialogTitle"><div class="dialog-head"><div><span class="tiny-label">КНИГА РОДОВОЇ ПАМ’ЯТІ</span><h2 id="dialogTitle"></h2></div><button id="closeDialog" class="icon-button" aria-label="Закрити вікно"><svg><use href="#i-close"/></svg></button></div><div id="dialogBody"></div></dialog>
 <div id="toast" class="toast" role="status"></div>
 <noscript><p class="noscript">Для пошуку увімкніть виконання сценаріїв у браузері.</p></noscript>
-<script type="module" src="app.js?v=index-title"></script>
+<script type="module" src="app.js?v=magnifier-handle"></script>
 </body></html>

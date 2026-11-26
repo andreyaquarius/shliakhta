@@ -33,7 +33,8 @@ export function foldGeometry(width, height, anchor, pull) {
  const crease = (anchor.x-dx/2)*nx+(anchor.y-dy/2)*ny;
  const spineX = direction > 0 ? 0 : width;
  const spineLimit = spineX*nx+Math.max(0,height*ny);
- const bend = Math.max(0,Math.min(32,distance*.24,crease-spineLimit));
+ const radius = 29 + 15*Math.sin(Math.PI*travel/(2*width));
+ const bend = Math.max(0,Math.min(radius,distance*.24,crease-spineLimit));
  return {nx,ny,crease,bend,distance};
 }
 
@@ -93,14 +94,17 @@ export function createPageCurl(book, source, underneath, reverse, front = source
    piece.style.transform = `matrix(${1+(slope-1)*nx*nx},${skew},${skew},${1+(slope-1)*ny*ny},${shift*nx},${shift*ny})`;
   });
 
+  const progress = Math.min(1,distance/(2*width));
+  const lift = Math.sin(Math.PI*progress);
   const folded = clip(rectangle,nx,ny,crease,-1).map(([x,y])=>{
    const depth = 2*(x*nx+y*ny-crease);
-   return [width+x-depth*nx-5, y-depth*ny+6];
+   return [width+x-depth*nx-3-7*lift, y-depth*ny+3+8*lift];
   });
   shadow.hidden = folded.length<3 || distance<1;
   if (!shadow.hidden) {
    shadow.style.setProperty('--shadow-shape',polygon(folded));
-   shadow.style.opacity = String(Math.min(.55,distance/90)*(1-.58*Math.min(1,distance/(2*width))));
+   shadow.style.setProperty('--shadow-softness',`${4+9*lift}px`);
+   shadow.style.opacity = String(Math.min(.54,distance/90)*(1-.5*progress));
   }
  }
 

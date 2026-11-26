@@ -1,4 +1,5 @@
-import { createPageCurl } from './page-curl.js?v=bound-spine';
+import { createPageCurl } from './page-curl.js?v=leather-spread';
+import { createBookMagnifier } from './magnifier.js?v=drag-handle';
 const $ = (id) => document.getElementById(id);
 const esc = (v) => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const icon = name => `<svg aria-hidden="true"><use href="#i-${name}"/></svg>`;
@@ -28,6 +29,7 @@ const titlePage = $('titlePage');
 const book = $('book');
 const bookWrap = $('bookWrap');
 const bookSound = $('bookSound');
+const magnifier = createBookMagnifier({ book, toggle: $('magnifierToggle'), returnButton: $('magnifierReturn'), lens: $('bookMagnifier'), copyPage: pageCopy, onPickUp: pickUpMagnifier });
 const mobileBook = matchMedia('(max-width: 660px)');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 let activeTurn = null;
@@ -53,8 +55,8 @@ const surnameKey=value=>normalizeSurname(value).split(' ').map(word=>word
 const surnameInitial=name=>name[0]?.toLocaleUpperCase('uk-UA');
 const surnameAt=(record,initial)=>
  (initial?record.indexedSurnames.find(name=>surnameInitial(name)===initial):record.surnames?.[0])||'';
-function compareCases(left,right,initial=''){
- const a=surnameAt(left,initial),b=surnameAt(right,initial);
+function compareCases(left,right,initial='',rightInitial=initial){
+ const a=surnameAt(left,initial),b=surnameAt(right,rightInitial);
  return Number(Boolean(b))-Number(Boolean(a))||ukrainianOrder.compare(a||left.name,b||right.name)
   ||ukrainianOrder.compare(left.name,right.name);
 }
@@ -94,6 +96,10 @@ function documentLink(url,label,className=''){
  return `<a${className?` class="${className}"`:''} href="${esc(url)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
 }
 function notify(message){$('toast').textContent=message;$('toast').classList.add('visible');clearTimeout(notify.timer);notify.timer=setTimeout(()=>$('toast').classList.remove('visible'),2800);}
+function pickUpMagnifier(event){
+ cancelPageTurn();
+ if(event.type==='click'&&event.pointerType==='touch')notify('Торкніться тексту й пересувайте лупу за ручку.');
+}
 function saveState(){try{localStorage.setItem('shliakhta-bookmarks',JSON.stringify([...saved]));}catch{notify('Закладку збережено лише до закриття сторінки.');}$('savedCount').textContent=saved.size;}
 function renderAlphabet(){$('alphabet').innerHTML=[['','Усі'],...[...alphabet].map(c=>[c,c])].map(([v,t])=>`<button data-letter="${v}" class="${v===letter?'active':''}" aria-pressed="${v===letter}">${t}</button>`).join('');}
 const typedLetter=query=>query.length===1&&alphabet.includes(query.toLocaleUpperCase('uk-UA'))?query.toLocaleUpperCase('uk-UA'):'';
@@ -127,6 +133,7 @@ function render(){
  renderAlphabet();renderIndex();renderCase();saveState();
 }
 function renderIndex(){
+ magnifier.hide();
  const totalPages=Math.max(1,Math.ceil(filtered.length/pageSize()));page=Math.max(0,Math.min(page,totalPages-1));
  const query=$('search').value.trim(),initial=letter||typedLetter(query);
  $('indexList').innerHTML=filtered.length?filtered.slice(page*pageSize(),(page+1)*pageSize()).map(r=>`<button class="case-row ${selected?.id===r.id?'chosen':''}" data-id="${esc(r.id)}" ${selected?.id===r.id?'aria-current="true"':''}><span><strong>${esc(indexHeading(r,initial))}</strong><small>${esc(archives[r.archive].short)} · Ф. ${esc(r.fond)} · Оп. ${esc(r.opis)} · Спр. ${esc(r.number)}${saved.has(r.id)?' · Закладка':''}</small>${indexMatchLabel(r,query)}</span><span class="row-date">${r.dates?esc(r.dates):'<span class="chevron right"></span>'}</span></button>`).join(''):`<div class="empty">${savedOnly?'Тут будуть ваші збережені справи. Натисніть на закладку у верхньому куті сторінки справи.':'За цим запитом справ не знайдено. Спробуйте частину прізвища або його історичне написання.'}<button id="resetFilters">${savedOnly?'Повернутися до каталогу':'Скинути фільтри'}</button></div>`;
@@ -140,6 +147,8 @@ function caseMarkup(r){
  const splitName=hasName&&r.kind==='personal';
  const heading=splitName?firstWord:r.name;
  const subtitle=splitName?(rest.join(' ')||'Справа про дворянське походження'):'';
+ const description=r.title&&r.title!==r.name?r.title:'';
+ const compact=r.name.length+description.length>120;
  const caseKind=hasName?kindLabels[r.kind]:'Архівна справа';
  const facts=[r.dates,r.leaves?`${format(r.leaves)} арк.`:null].filter(Boolean);
  const archiveCopy=r.digital_sources?.[0];
@@ -148,17 +157,20 @@ function caseMarkup(r){
   : documentLink(r.source,icon('book')+archiveLabel(r),'source-link')+
     (r.inventory_scan?documentLink(r.inventory_scan,inventoryScanLabel(r.inventory_scan),'archive-description-link'):'');
  return `<div class="running-head case-running"><span>${esc(a.region.toLocaleUpperCase('uk-UA'))} · ФОНД ${esc(r.fond)}</span><button class="save-case ${saved.has(r.id)?'saved':''}" id="saveCase" aria-label="${saved.has(r.id)?'Видалити із закладок':'Зберегти у закладки'}" aria-pressed="${saved.has(r.id)}" title="Зберегти справу">${icon('mark')}</button></div>
+ <div class="case-reading${compact?' case-reading-compact':''}">
  <div class="case-top"><span class="case-kind">${esc(caseKind.toLocaleUpperCase('uk-UA'))}</span><h2 class="family-name${r.kind==='reference'?' reference-title':''}">${esc(heading)}</h2>${subtitle?`<p class="case-person">${esc(subtitle)}</p>`:''}<img class="engraving" src="tree.svg" alt="" draggable="false"></div>
  <div class="ornament-line" aria-hidden="true">❧</div>
  <dl class="case-metadata"><div><dt>ФОНД</dt><dd>${esc(r.fond)}</dd></div><div><dt>ОПИС</dt><dd>${esc(r.opis)}</dd></div><div><dt>СПРАВА</dt><dd>${esc(r.number)}</dd></div></dl>
- ${r.title&&r.title!==r.name?`<p class="case-description">${esc(r.title)}</p>`:''}
+ ${description?`<p class="case-description">${esc(description)}</p>`:''}
  ${facts.length?`<div class="case-facts">${facts.map(value=>`<span>${esc(value)}</span>`).join('')}</div>`:''}
+ </div>
  <div class="archive-place"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5M4 9h16M5 10v9m5-9v9m4-9v9m5-9v9M2 22h20M3 19h18"/></svg><div><strong>${esc(a.name)}</strong><p>${esc(a.fundNames?.[r.fond]||a.fund)}</p></div></div>
  <div class="case-actions"><div class="case-document-links">${links}</div><button class="copy-button" id="copyCitation" aria-label="Скопіювати архівне посилання" title="Скопіювати архівне посилання">${icon('copy')}</button></div>
- <div class="case-foot"><span class="case-detail-links"><button class="source-detail" id="caseSources">Джерела справи</button>${r.index_references?.length?'<button class="source-detail" id="caseIndexReferences">Іменний покажчик</button>':''}${r.surname_index?`<button class="source-detail" id="caseSurnames">Прізвища зі списку родів (${format(r.surname_index.verified_names)})</button>`:''}</span><span>Сторінка ${format(r.ordinal+1)}</span></div>${pageGrips}`;
+ <div class="case-foot"><span class="case-detail-links"><button class="source-detail" id="caseSources">Джерела справи</button>${r.index_references?.length?'<button class="source-detail" id="caseIndexReferences">Іменний покажчик</button>':''}${r.surname_index?`<button class="source-detail" id="caseSurnames">Прізвища зі списку родів (${format(r.surname_index.verified_names)})</button>`:''}</span><span>Сторінка ${format(bookOrdinal(r)+1)}</span></div>${pageGrips}`;
 }
 const pageGrips='<span class="page-grip" aria-hidden="true"></span><span class="page-grip page-grip-left mobile-grip" aria-hidden="true"></span>';
 function renderCase(){
+ magnifier.hide();
  casePage.innerHTML=caseMarkup(selected);
  updateTurnControls();
  setBookProgress(titleOpen?0:bookProgress(selected));
@@ -171,6 +183,7 @@ function updateTurnControls(){
  $('nextCase').disabled=index<0||index>=filtered.length-1;
 }
 function setTitleOpen(open){
+ magnifier.hide();
  titleOpen=open;
  titlePage.hidden=!open;
  book.classList.toggle('title-open',open);
@@ -233,12 +246,24 @@ function nextCaseIndex(offset){
  const index=filtered.findIndex(r=>r.id===selected?.id);
  return index<0 ? -1 : index+offset;
 }
+function bookOrdinal(record){
+ const initial=letter||typedLetter($('search').value.trim());
+ if(!initial||surnameAt(record,initial)===surnameAt(record))return record.ordinal;
+ // Place a multi-surname record at its current index entry, in the order of the whole book.
+ let lower=0,upper=records.length-1;
+ while(lower<upper){
+  const middle=Math.floor((lower+upper)/2);
+  if(compareCases(record,records[middle],initial,'')>0)lower=middle+1;
+  else upper=middle;
+ }
+ return lower;
+}
 function bookProgress(record){
  const end=records.length-1;
  if(!record||end<=0)return 0;
  // Make the first and last few leaves perceptible even in the full catalogue.
  const edge=Math.min(end/2,8);
- const index=record.ordinal;
+ const index=bookOrdinal(record);
  return .64*index/end+.18*Math.min(index/edge,1)+.18*Math.max(1-(end-index)/edge,0);
 }
 function setBookProgress(progress){
@@ -354,13 +379,14 @@ function turn(offset){
  if(activeTurn||pageDrag?.offset)return;
  const plan=pageTurnPlan(offset);
  if(!plan)return;
+ magnifier.putDown();
  if(reducedMotion.matches||listMode){if(!listMode)playPageSound();applyTurn(plan);return;}
  finishPageTurn(beginPageTurn(offset,plan),true);
 }
 book.addEventListener('pointerdown',event=>{
  if(!event.isPrimary||event.button!==0)return;
  ignoreDragClick=false;
- if(activeTurn||pageDrag||event.shiftKey||listMode)return;
+ if(activeTurn||pageDrag||event.shiftKey||listMode||magnifier.active)return;
  const surface=event.target.closest('.index-page,.case-page');
  if(!surface||event.target.closest('a,button:not(.case-row),input,textarea,select'))return;
  const grip=event.target.closest('.page-grip');
@@ -546,6 +572,7 @@ function closeRoom(){
  clearTimeout(wheelReleaseTimer);
  window.addEventListener('wheel',onRoomWheel,{passive:false});
  cancelPageTurn();
+ magnifier.putDown();
  roomIsOpen=false;
  document.body.classList.remove('room-open','instant-room');
  $('readingRoom').hidden=true;
