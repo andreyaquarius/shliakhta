@@ -10,12 +10,14 @@ const archives = {
  dacho:{short:'ДАЧО',name:'Державний архів Чернігівської області',region:'Чернігівська губернія',fund:'Чернігівське губернське дворянське депутатське зібрання',fond:'133',url:'https://y2lmcmetyxjjaa.cg.gov.ua/!_%D0%9E%D0%9F%D0%98%D0%A1%D0%98/1_%D0%94%D0%B0%D0%B2%D0%BD%D1%96%D1%85%20%D0%B0%D0%BA%D1%82%D1%96%D0%B2/%D0%A4.133/',status:'738 карток у книзі',note:'Описи 1, 2, 4, 5 і 6 містять 737 змістових справ. Службова одиниця № 396 опису 1 має окрему картку. Для 702 справ є посилання на папки зі сканами. Опис 3 не зазначено в офіційному змісті фонду та анотованому реєстрі.'},
  dahmo:{short:'ДАХмО',name:'Державний архів Хмельницької області',region:'Подільська губернія',fund:'Подільське дворянське депутатське зібрання',fond:'230',url:'https://archium.dahmo.gov.ua/fonds/13780/',status:'7 999 карток у книзі',note:'Описи 1–5 містять відповідно 7 438, 320, 144, 4 і 93 шифри. Паспорт фонду зазначає 8 010 одиниць.'},
  dapo:{short:'ДАПО',name:'Державний архів Полтавської області',region:'Полтавська губернія',fund:'Полтавське губернське дворянське депутатське зібрання',fond:'379',url:'https://e-resource.poltava.archives.gov.ua/fonds/3660/',note:'Справи й родовідні списки за описами 1–3. Архівні описи, яким надано власні номери, також мають картки.'},
- daho:{short:'ДАХО (Харків)',name:'Державний архів Харківської області',region:'Харківська губернія',fund:'Харківське губернське дворянське депутатське зібрання',fundNames:{'15':'Канцелярія Харківського губернського предводителя дворянства'},fond:'14',fondLabel:'ФОНДИ 14 І 15',url:'https://archives.kh.gov.ua/?page_id=16179',status:'58 карток у книзі',note:'У фонді 14 опрацьовано 16 справ опису 11. У фонді 15 опрацьовано 40 справ опису 1 і 2 справи опису 2. Для двох родовідних книг є доступні копії.'},
+ daho:{short:'ДАХО (Харків)',name:'Державний архів Харківської області',region:'Харківська губернія',fund:'Харківське губернське дворянське депутатське зібрання',fundNames:{'15':'Канцелярія Харківського губернського предводителя дворянства','758':'Канцелярія предводителя дворянства Ізюмського повіту'},fond:'14',fondLabel:'ФОНДИ 14, 15 І 758',url:'https://archives.kh.gov.ua/?page_id=16179',note:'Родовідні книги, справи губернського предводителя дворянства та матеріали про посімейні списки дворян Ізюмського повіту.'},
+ dadono:{short:'ДАДоО',name:'Державний архів Донецької області',region:'Донеччина',fund:'Слов’янська повітова дворянська опіка',fundNames:{'252':'Проводир дворянства Бахмутського повіту','253':'Бахмутська дворянська опіка'},fond:'254',fondLabel:'ФОНДИ 252–254',url:'https://web.archive.org/web/20220707171831id_/https://old-dn.archives.gov.ua/fondy/spis_fondf_ukr.htm',note:'Повістки про складання дворянських списків, журнали дворянських опік, справи про дворянську гідність, спадщину та опіку над маєтками.'},
  dakherson:{short:'ДАХО (Херсон)',name:'Державний архів Херсонської області',region:'Херсонська губернія',fund:'Херсонське губернське дворянське депутатське зібрання',fond:'254',url:'https://kherson.archives.gov.ua/wp-content/uploads/2019/10/ReestrKhers.pdf',note:'Опис 1 містить документи про дворянські роди, грамоти та справи зібрання.'},
- cdiak:{short:'ЦДІАК',name:'Центральний державний історичний архів України, м. Київ',region:'Київ',fund:'Колекція документів Київської археографічної комісії',fundNames:{'127':'Київська духовна консисторія','481':'Київська центральна комісія для ревізії дій дворянських депутатських зібрань','1045':'Рівненський та Новоград-Волинський деканати'},fond:'220',fondLabel:'ФОНДИ 127, 220, 481 І 1045',url:'https://cdiak.archives.gov.ua/spysok_fondiv/',note:'Докази дворянського походження, рішення ревізійної комісії, іменні покажчики та справи духовних установ.'},
- cdial:{short:'ЦДІАЛ',name:'Центральний державний історичний архів України, м. Львів',region:'Галичина',fund:'Галицьке намісництво',fundNames:{'131':'Колекція грамот на пергаменті','134':'Колекція документів про шляхетські маєтки'},fond:'146',fondLabel:'ФОНДИ 131, 134 І 146',url:'https://archium.tsdial.archives.gov.ua/inventories/1445/',note:'Справи та грамоти про підтвердження шляхетства з Галицького намісництва, колекції документів про шляхетські маєтки та колекції грамот на пергаменті.'},
+ cdiak:{short:'ЦДІАК',name:'Центральний державний історичний архів України, м. Київ',region:'Київ',fund:'Колекція документів Київської археографічної комісії',fundNames:{'127':'Київська духовна консисторія','481':'Київська центральна комісія для ревізії дій дворянських депутатських зібрань','1045':'Рівненський та Новоград-Волинський деканати','1709':'Харківське намісницьке правління','1918':'Валківська дворянська опіка','1920':'Ізюмська дворянська опіка','1923':'Чугуївська дворянська опіка'},fond:'220',fondLabel:'ДВОРЯНСЬКІ СПРАВИ ТА ПОКАЖЧИКИ',url:'https://cdiak.archives.gov.ua/e-directory.php',note:'Докази дворянського походження, рішення ревізійної комісії, справи дворянських опік та списки дворян Харківського намісництва.'},
+ cdial:{short:'ЦДІАЛ',name:'Центральний державний історичний архів України, м. Львів',region:'Галичина',fund:'Галицьке намісництво',fundNames:{'131':'Колекція грамот на пергаменті','134':'Колекція документів про шляхетські маєтки','165':'Крайовий комітет, м. Львів','166':'Крайова табуля, м. Львів','836':'Третери'},fond:'146',fondLabel:'ФОНДИ 131, 134, 146, 165, 166 І 836',url:'https://archium.tsdial.archives.gov.ua/inventories/1445/',note:'Справи, родовідні матеріали та грамоти про підтвердження шляхетства. Серед джерел Галицьке намісництво, Крайовий комітет, Крайова табуля й родинний фонд Третерів.'},
  anrm:{short:'НАРМ',name:'Національний архів Республіки Молдова',region:'Бессарабія',fund:'Бессарабське дворянське депутатське зібрання',fond:'88',url:'https://arhiva.gov.md/inventarele-fondul-nr-88-adunarea-deputatilor-nobilimii-din-gubernia-basarabia-1811-1917/',note:'Відібрані справи про походження родів, зарахування до бессарабського дворянства та родовідні книги.'},
  daark:{short:'ДААРК',name:'Державний архів в Автономній Республіці Крим',region:'Таврійська губернія',fund:'Таврійське дворянське депутатське зібрання',fond:'49',url:'https://db.archives.gov.ua/metric-books/?arch_id=11',status:'Частина справ у каталозі',note:"У каталозі 79 справ з опису 1 фонду 49."},
+ rgia:{short:'РГІА',name:'Російський державний історичний архів',fund:'Департамент Герольдії Правительствуючого Сенату',fond:'1343',url:'https://fgurgia.ru/search',note:'Іменні справи з описів 16–37, родовідні книги з опису 51, абеткові покажчики й матеріали ревізій дворянства з описів 45 та 56–58.'},
  lost:{short:'ДАДнО · історична згадка',name:'Державний архів Дніпропетровської області',region:'Катеринославська губернія',fund:'Катеринославське дворянське депутатське зібрання',fond:'227',url:'https://undiasd.archives.gov.ua/doc/reestr%20vtrachenux-1.pdf',status:'У реєстрі втрачених фондів',note:"Ф. 227 наведений у державному реєстрі втрачених фондів, с. 143: 29 справ за 1851–1916 рр. Історична згадка збережена в реєстрі джерел; доступних справ із цього фонду до книги не додано."}
 };
 let records=[],filtered=[],selected=null,page=0,letter='',savedOnly=false,listMode=false;
@@ -85,12 +87,17 @@ function caseNumber(value,archive){
 const kindLabels={personal:'Іменна або родова справа',reference:'Довідковий матеріал',unknown:'Справа'};
 const surnameMatches=(entry,terms)=>[entry.display_name||entry.name,entry.name].some(name=>terms.every(term=>normalizeSurname(name).includes(term)));
 const archiveLabel=r=>({case:'Картка справи в архіві',inventory:'Опис на сайті архіву',fund:'Довідка архіву'})[r.archive_scope];
-const inventoryScanLabel=url=>new URL(url).hostname==='uk.wikisource.org'?'Скан опису у Вікіджерелах':'Скан опису на сайті архіву';
-function scanLabel(url){
+const inventoryScanLabel=url=>({
+ 'uk.wikisource.org':'Скан опису у Вікіджерелах',
+ 'web.archive.org':'Збережена копія опису',
+})[new URL(url).hostname]||'Скан опису на сайті архіву';
+function scanLabel(url,partial=false){
  const host=new URL(url).hostname;
- if(host==='www.familysearch.org')return 'Скани в родовідній бібліотеці';
- if(host==='uk.wikisource.org')return 'Скани у Вікіджерелах';
- return 'Скани на сайті архіву';
+ const label=partial?'Фрагмент справи':'Скани';
+ if(host==='www.familysearch.org')return `${label} в родовідній бібліотеці`;
+ if(host==='uk.wikisource.org')return `${label} у Вікіджерелах`;
+ if(host==='web.archive.org')return `${label} у збереженій копії сайту архіву`;
+ return `${label} на сайті архіву`;
 }
 function documentLink(url,label,className=''){
  return `<a${className?` class="${className}"`:''} href="${esc(url)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
@@ -152,11 +159,16 @@ function caseMarkup(r){
  const caseKind=hasName?kindLabels[r.kind]:'Архівна справа';
  const facts=[r.dates,r.leaves?`${format(r.leaves)} арк.`:null].filter(Boolean);
  const archiveCopy=r.digital_sources?.[0];
- const links=archiveCopy
-  ? documentLink(archiveCopy,icon('book')+scanLabel(archiveCopy),'source-link')+documentLink(r.source,archiveLabel(r),'archive-description-link')
+ const savedDescription=r.archive==='dadono'?r.inventory_scan:null;
+ const descriptionLinks=savedDescription
+  ? documentLink(savedDescription,icon('book')+inventoryScanLabel(savedDescription),'source-link')+
+    documentLink(r.source,archiveLabel(r),'archive-description-link')
   : documentLink(r.source,icon('book')+archiveLabel(r),'source-link')+
     (r.inventory_scan?documentLink(r.inventory_scan,inventoryScanLabel(r.inventory_scan),'archive-description-link'):'');
- return `<div class="running-head case-running"><span>${esc(a.region.toLocaleUpperCase('uk-UA'))} · ФОНД ${esc(r.fond)}</span><button class="save-case ${saved.has(r.id)?'saved':''}" id="saveCase" aria-label="${saved.has(r.id)?'Видалити із закладок':'Зберегти у закладки'}" aria-pressed="${saved.has(r.id)}" title="Зберегти справу">${icon('mark')}</button></div>
+ const links=archiveCopy
+  ? documentLink(archiveCopy,icon('book')+scanLabel(archiveCopy,r.digital_copy_partial),'source-link')+documentLink(r.source,archiveLabel(r),'archive-description-link')
+  : descriptionLinks;
+ return `<div class="running-head case-running"><span>${esc((r.region||a.region).toLocaleUpperCase('uk-UA'))} · ФОНД ${esc(r.fond)}</span><button class="save-case ${saved.has(r.id)?'saved':''}" id="saveCase" aria-label="${saved.has(r.id)?'Видалити із закладок':'Зберегти у закладки'}" aria-pressed="${saved.has(r.id)}" title="Зберегти справу">${icon('mark')}</button></div>
  <div class="case-reading${compact?' case-reading-compact':''}">
  <div class="case-top"><span class="case-kind">${esc(caseKind.toLocaleUpperCase('uk-UA'))}</span><h2 class="family-name${r.kind==='reference'?' reference-title':''}">${esc(heading)}</h2>${subtitle?`<p class="case-person">${esc(subtitle)}</p>`:''}<img class="engraving" src="tree.svg" alt="" draggable="false"></div>
  <div class="ornament-line" aria-hidden="true">❧</div>
@@ -449,7 +461,7 @@ book.addEventListener('click',event=>{
 $('turnTitle').onclick=()=>turn(1);
 $('previousCase').onclick=()=>turn(-1);$('nextCase').onclick=()=>turn(1);
 function caseSourcesMarkup(r){
- const copyLinks=(r.digital_sources||[]).map((url,i)=>`<li>${documentLink(url,scanLabel(url)+(r.digital_sources.length>1?' · '+(i+1):''))}</li>`);
+ const copyLinks=(r.digital_sources||[]).map((url,i)=>`<li>${documentLink(url,scanLabel(url,r.digital_copy_partial)+(r.digital_sources.length>1?' · '+(i+1):''))}</li>`);
  const variants=(r.source_variants||[]).map(variant=>{
   const details=[variant.dates,variant.leaves?`${format(variant.leaves)} арк.`:null].filter(Boolean);
   if(!variant.title&&!variant.source&&!details.length)return '';
@@ -501,14 +513,15 @@ function openIndexReferences(record){
  const query=$('search').value.trim();
  const initial=query&&indexReferencesFor(record,query).length?query:'';
  const items=value=>indexReferencesFor(record,value).map(ref=>{
-  const location=`кадр ${ref.page}${ref.row==null?'':`, запис ${ref.row}`}${ref.leaves?` · арк. ${ref.leaves}`:''}`;
+  const frame=ref.page==null?'':`кадр ${ref.page}${ref.row==null?'':`, запис ${ref.row}`}`;
+  const location=[frame,ref.leaves?`арк. ${ref.leaves}`:''].filter(Boolean).join(' · ');
   const source=new URL(ref.source);
   if(source.hostname==='uk.wikisource.org'&&source.pathname.startsWith('/wiki/')&&/\.(pdf|djvu)$/i.test(source.pathname)){
    const title=decodeURIComponent(source.pathname.slice('/wiki/'.length));
    source.pathname='/w/index.php';
    source.search=new URLSearchParams({title,page:ref.page}).toString();
   }
-  return `<li><strong>${esc(ref.surname)}</strong> <span>${documentLink(source.href,esc(`${ref.index} · ${location}`))}</span></li>`;
+  return `<li><strong>${esc(ref.surname)}</strong> <span>${documentLink(source.href,esc([ref.index,location].filter(Boolean).join(' · ')))}</span></li>`;
  }).join('');
  openDialog('Іменний покажчик',`<div class="dialog-prose"><label for="surnameInCase">Прізвище в покажчику</label><input id="surnameInCase" class="surname-input" type="search" value="${esc(initial)}"><ul class="surname-results" id="surnameResults">${items(initial)}</ul><p id="emptyIndexResults" hidden>Збігів для цієї справи не знайдено.</p></div>`);
  const input=$('surnameInCase');
@@ -663,7 +676,7 @@ window.addEventListener('hashchange',()=>{
 });
 async function init(){
  try{
-  const response=await fetch('catalog.json');
+  const response=await fetch('catalog.json?v=donetsk-inventories');
   if(!response.ok)throw new Error('catalog');
   records=await response.json();
   for(const record of records){
@@ -677,7 +690,7 @@ async function init(){
    record.surnameKeys=names.map(surnameKey);
    record.indexReferenceKeys=referencedNames.map(surnameKey);
    const alternateDescriptions=(record.source_variants||[]).map(v=>`${v.title||''} ${v.dates||''}`).join(' ');
-   record.search=normalize(`${record.name} ${record.title||''} ${(record.surnames||[]).join(' ')} ${archive.name} ${archive.short} ф ${record.fond} оп ${record.opis} спр ${record.number} ${record.dates||''} ${(record.aliases||[]).join(' ')} ${alternateDescriptions}`);
+   record.search=normalize(`${record.name} ${record.title||''} ${(record.surnames||[]).join(' ')} ${record.region||''} ${archive.name} ${archive.short} ф ${record.fond} оп ${record.opis} спр ${record.number} ${record.dates||''} ${(record.aliases||[]).join(' ')} ${alternateDescriptions}`);
    if(verified.length)record.surnameSearch=verified.flatMap(entry=>[entry.name,entry.display_name].filter(Boolean).map(normalizeSurname));
    recordsById.set(record.id,record);
    for(const id of record.alternate_ids||[])recordsById.set(id,record);

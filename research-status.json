@@ -1,28 +1,30 @@
 {
-  "records": 31362,
+  "records": 38062,
   "updated": "2026-11-26",
   "archives": {
+    "rgia": 6410,
     "dako": 15524,
+    "cdial": 150,
     "dapo": 26,
     "dahmo": 7999,
     "dazho": 6706,
-    "cdial": 48,
     "dacho": 738,
-    "cdiak": 90,
-    "daho": 58,
+    "cdiak": 244,
+    "daho": 61,
     "anrm": 73,
+    "dadono": 31,
     "dakherson": 21,
     "daark": 79
   },
   "verification": {
-    "official": 15594,
-    "scan": 583,
+    "official": 22038,
+    "scan": 824,
     "transcription": 14408,
-    "pdf": 777
+    "pdf": 792
   },
   "kinds": {
-    "personal": 27909,
-    "reference": 3448,
+    "personal": 34419,
+    "reference": 3638,
     "unknown": 5
   },
   "previous_records": 31059,
@@ -70,7 +72,7 @@
       "fond": "14",
       "records": 16,
       "status": "Опис 11 звірено з реєстром і переліком оцифрованих справ",
-      "coverage": "16 шифрів. Три картки з адресами цифрових копій, з яких дві перевірені на доступність. Іменний покажчик до дев’яти книг має 58 сторінок OCR. № 13 зафіксовано у старому описі."
+      "coverage": "16 шифрів. Для трьох справ знайдено цифрові копії, зокрема збережений ZIP справи 8. Іменний покажчик до дев’яти книг має 58 сторінок OCR. № 13 зафіксовано у старому описі."
     },
     {
       "archive": "daho",
@@ -149,7 +151,7 @@
       "https://kherson.archives.gov.ua/wp-content/uploads/2019/10/ReestrKhers.pdf"
     ],
     "lost": [
-      null
+      "https://undiasd.archives.gov.ua/doc/reestr%20vtrachenux-1.pdf"
     ],
     "dako": [
       "https://archium.dako.gov.ua/fonds/227/",
@@ -5754,7 +5756,7 @@
         "prefix": "b'AT&TFORM\\x02!\\xa9hDJVM'"
       }
     },
-    "records_with_copy_links": 2,
+    "records_with_copy_links": 3,
     "copies_verified_readable": [
       "14-11-10",
       "14-11-11"
@@ -5878,17 +5880,18 @@
   },
   "language": "uk",
   "archive_links": {
-    "official_archive_links": 31362,
+    "official_archive_links": 38062,
     "cases_with_digital_links": {
       "dako": 3906,
       "dahmo": 4628,
       "dazho": 5753,
       "dacho": 702,
       "cdiak": 15,
+      "cdial": 9,
+      "rgia": 1,
       "dakherson": 1,
       "daark": 79,
-      "cdial": 4,
-      "daho": 2
+      "daho": 3
     },
     "method": "Посилання на скани зіставлено за архівом, фондом, описом і справою. Опис архіву доступний окремо."
   },
@@ -5908,7 +5911,7 @@
       "dazho": 3,
       "dahmo": 2
     },
-    "cases_with_surnames_in_headings": 28324,
+    "cases_with_surnames_in_headings": 34838,
     "number_only_review": {
       "film_register": "Реєстр ДАХмО ф. 230 у Супрязі від 22.11.2026, зіставлення за повним шифром.",
       "followup": {
@@ -6616,8 +6619,847 @@
       "dako": 7
     }
   },
+  "nobility_inventory_additions": {
+    "reviewed_on": "2026-11-26",
+    "inventories": [
+      {
+        "archive": "ЦДІАК",
+        "fond": "481",
+        "opis": "1",
+        "source": "https://cdiak.archives.gov.ua/files/f.0481op.0001.pdf",
+        "inventory_scan": "https://uk.wikisource.org/wiki/Файл:ЦДІАК_Фонд_481_Опис_1.pdf",
+        "sha256": "29e00ee00d201795fe42afe25178f76177fe8f8cbd4c34b2e267b5c00228c62d",
+        "reviewed_pdf_pages": [
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "new_records": 70,
+        "alphabetical_books": [
+          273,
+          274,
+          275,
+          276,
+          278,
+          280,
+          281,
+          282,
+          283,
+          284,
+          285
+        ],
+        "note": "Зіставлено зі сканом заголовки, дати та шифри доповнення. Повторювальні записи розгорнуто за попереднім рядком. Для 245 наведено рік через суперечливу послідовність місяців. Для 287–289 потрібне окреме звіряння рукописних доповнень і дат. Одинадцять алфавітних книг знайдено за заголовками опису. Постатейний покажчик потребує сканів самих книг."
+      },
+      {
+        "archive": "ЦДІАК",
+        "fond": "481",
+        "opis": "2",
+        "source": "https://cdiak.archives.gov.ua/files/f.0481op.0002.pdf",
+        "sha256": "e18632f0edee715a8650ee59a36838820ed596842db93f7b5db337e6be7dd465",
+        "reviewed_pdf_pages": [
+          7,
+          8
+        ],
+        "new_records": 14,
+        "note": "Вибрано справи про належність до дворянства й видачу свідоцтв. Для справи 53 на сторінці 9 прочитано продовження заголовка зі сторінки 8. Прізвища зчитано з українською передачею. Рядки з нерозбірливими або непевними прізвищами залишено для повторного читання."
+      },
+      {
+        "archive": "ЦДІАЛ",
+        "fond": "836",
+        "opis": "1",
+        "source": "https://tsdial.archives.gov.ua/pdf/F.%20836.pdf",
+        "new_records": 14,
+        "note": "Вибірка з опису родинного фонду Третерів. Звірено документи про шляхетство, генеалогічні таблиці та описи гербів. У № 1357 архівний опис подає форму «Середницьських». У пошуку використано «Середницькі»."
+      },
+      {
+        "archive": "ЦДІАЛ",
+        "fond": "166",
+        "opis": "15",
+        "source": "https://tsdial.archives.gov.ua/pdf/F.%20166%20op.%2015.pdf",
+        "new_records": 1,
+        "note": "Зі службового опису взято шифр, заголовок, дати і кількість аркушів справи 238. Заголовок об’єднує прохання про шляхетство й документи про нерухомість двох інших осіб."
+      },
+      {
+        "archive": "ЦДІАЛ",
+        "fond": "165",
+        "opis": "6а",
+        "source": "https://archium.tsdial.archives.gov.ua/inventories/422/",
+        "new_records": 1,
+        "note": "Справу 30 ідентифіковано за шифром оприлюдненого фрагмента. На аркуші 401 є два окремі записи про Дидинських і Міклашевських. У картці наведено заголовок за змістом фрагмента. Доступні обкладинка й аркуш 401, повна копія книги не підтверджена."
+      }
+    ],
+    "remaining_sources": [
+      {
+        "archive": "ЦДІАК",
+        "fond": "481",
+        "opis": "3",
+        "source": "https://cdiak.archives.gov.ua/files/f.0481op.0003.pdf",
+        "note": "Під час попередньої перевірки файл архіву повертав HTTP 403. Згодом знайдено збережену копію офіційного PDF і внесено першу вибірку справ."
+      },
+      {
+        "archive": "ЦДІАЛ",
+        "fond": "165",
+        "opis": "3",
+        "source": "https://archium.tsdial.archives.gov.ua/inventories/415/",
+        "note": "Електронна картка підтверджує тему визнання шляхетства. Згодом знайдено збережену копію офіційного PDF і внесено першу вибірку справ."
+      }
+    ],
+    "records_by_archive": {
+      "cdiak": 84,
+      "cdial": 16
+    },
+    "cases_with_surnames": 30,
+    "cases_with_digital_links": {
+      "cdial": 1
+    }
+  },
+  "nobility_third_inventories": {
+    "reviewed_on": "2026-11-26",
+    "inventories": [
+      {
+        "archive": "ЦДІАК",
+        "fond": "481",
+        "opis": "3",
+        "source": "https://cdiak.archives.gov.ua/files/f.0481op.0003.pdf",
+        "snapshot": "https://web.archive.org/web/20241002142854id_/https://cdiak.archives.gov.ua/files/f.0481op.0003.pdf",
+        "reviewed_pdf_pages": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "new_records": 43,
+        "archival_prefix_sha256": [
+          "41cb48d6405eaefd9cb40bf6b0a35f58dbe0321bdc835a18e0d343c10ea3cafa",
+          "4e70205b44d8fcc83fc1fe5c71c77c3cc32e4bd18308d09e53613f15aa298f2f"
+        ],
+        "note": "Вибірка зі скану опису. Іменні справи 15–49 прочитано послідовно. Зі справ 1–14 та 50–61 вибрано матеріали про ревізію, підтвердження походження та видачу свідоцтв. Решта опису потребує опрацювання."
+      },
+      {
+        "archive": "ЦДІАЛ",
+        "fond": "165",
+        "opis": "3",
+        "source": "https://tsdial.archives.gov.ua/pdf/F.%20165%20op.%203.pdf",
+        "snapshot": "https://web.archive.org/web/20240608073832id_/https://tsdial.archives.gov.ua/pdf/F.%20165%20op.%203.pdf",
+        "archium": "https://archium.tsdial.archives.gov.ua/inventories/415/",
+        "reviewed_pdf_pages": [
+          5,
+          6,
+          7
+        ],
+        "new_records": 86,
+        "pdf_pages": 154,
+        "archival_prefix_sha256": [
+          "ec6fe7351c33632ad6d0c64a2a2c422c7cf0fec3f4ea3a558b77be715bbd86e5",
+          "5d7149eb148729e87ca7e4ca7081990f4c030a408d70658b019461c2668e2073"
+        ],
+        "note": "Зі скану опису послідовно прочитано справи 1–86. За змістом опису справи 1–5366 присвячені підтвердженню шляхетства. Для наступних справ перевірено тільки зміст. № 5367 охоплює покажчики, генеалогічні таблиці й матеріали, які не збереглися. № 5368–5369 — старі описи.",
+        "verified_digital_cases": [
+          58,
+          59,
+          60,
+          61
+        ],
+        "copy_research": "На плівці FamilySearch 007811395 візуально зіставлено підгрупи 3–6 за шифрами й заголовками обкладинок або службових кадрів. Для № 61 збережено дати офіційного опису 1783–1891. На службовому кадрі зазначено 1763–1891. Для решти карток окремі початкові кадри не звірено. AGAD описує діапазони справ 1–2170 та 2171–4406 і зазначає доступ до сканів на комп’ютерах читального залу."
+      }
+    ],
+    "volyn_alphabetical_books": {
+      "archive": "ЦДІАК",
+      "fond": "481",
+      "opis": "1",
+      "numbers_checked": [
+        273,
+        274,
+        275,
+        276,
+        278,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285
+      ],
+      "verified_public_scans": [],
+      "matched_supriaha_packages": 0,
+      "surname_rows_from_scans": 0,
+      "note": "Перевірено повні шифри у відкритих покажчиках, Вікіджерелах, категорії Вікісховища та каталозі Супряги. У сусідніх справ 272, 277 і 279 є власні скани під окремими шифрами. Для справ 273, 275 і 281 знайдено цитування окремих аркушів без доступу до сканів. В офіційній таблиці спільного оцифрування ЦДІАК і FamilySearch за кожним із 11 повних шифрів показано «Нічого не знайдено»."
+    },
+    "records_by_archive": {
+      "cdiak": 43,
+      "cdial": 86
+    }
+  },
+  "eastern_nobility": {
+    "source": "https://fgurgia.ru/search",
+    "fund": "1343",
+    "inventory": "51",
+    "method": "Шифри та заголовки звірено з електронним каталогом архіву за шістьма назвами губерній. Назви подано українською. Спільний інтервал 1683–1917 років з архівного опису опущено там, де він не уточнює дат справи.",
+    "search_scope": "Родовідні книги, списки дворян і документи про зарахування до дворянства. Іменні справи описів 16–37 у цей перегляд не входять.",
+    "generic_catalogue_dates_omitted": [
+      "rgia-1343-51-585",
+      "rgia-1343-51-672",
+      "rgia-1343-51-671",
+      "rgia-1343-51-626",
+      "rgia-1343-51-653",
+      "rgia-1343-51-654",
+      "rgia-1343-51-664"
+    ],
+    "catalogue_marks_scanned_no_open_file_in_case_card": [
+      "rgia-1343-51-98",
+      "rgia-1343-51-542",
+      "rgia-1343-51-585",
+      "rgia-1343-51-671",
+      "rgia-1343-51-672",
+      "rgia-1343-51-773"
+    ],
+    "excluded_cases": {
+      "rgia-1343-51-679": {
+        "source": "https://fgurgia.ru/object/2996921",
+        "reason": "Заголовок списку чиновників і офіцерів не встановлює належність до конкретної губернії."
+      },
+      "rgia-1343-51-682": {
+        "source": "https://fgurgia.ru/object/3455697",
+        "reason": "Електронний каталог визначає справу як родовідну книгу дворян Бакинської губернії."
+      }
+    },
+    "kherson_surname_index": {
+      "case": "rgia-1343-51-585",
+      "source": "https://fgurgia.ru/object/2997503",
+      "folios_listed": 90,
+      "folios_reviewed": 90,
+      "links": 1029,
+      "distinct_surnames": 880,
+      "method": "Прізвища з електронних карток аркушів. Охоплення відображає склад електронного покажчика."
+    },
+    "records_by_region": {
+      "Катеринославська губернія": 2,
+      "Полтавська губернія": 6,
+      "Таврійська губернія": 17,
+      "Слобідсько-Українська губернія": 40,
+      "Херсонська губернія": 3,
+      "Харківська губернія": 2
+    },
+    "cases_with_digital_links": 0
+  },
+  "rgia_personal": {
+    "fund": "1343",
+    "inventories": [
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37"
+    ],
+    "method": "Переглянуто всі сторінки офіційного пошуку за назвами трьох губерній і Слобідсько-Української губернії. Справи зіставлено за фондом, описом і номером.",
+    "scope": "Включено іменні справи, в архівному заголовку яких зазначено відповідну губернію. Належність справ із заголовками без географії потребує окремої перевірки.",
+    "queries": {
+      "kherson": {
+        "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%A5%D0%B5%D1%80%D1%81%D0%BE%D0%BD&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+        "pages": 125,
+        "hits": 2495
+      },
+      "kharkiv": {
+        "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%A5%D0%B0%D1%80%D1%8C%D0%BA%D0%BE%D0%B2&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+        "pages": 127,
+        "hits": 2528
+      },
+      "katerynoslav": {
+        "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%BE%D1%81%D0%BB%D0%B0%D0%B2&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+        "pages": 74,
+        "hits": 1463,
+        "first_page_source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=16&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%BE%D1%81%D0%BB%D0%B0%D0%B2&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+        "first_page_note": "Перші 19 результатів із потрібних описів звірено окремим пошуком за описом 16. Наступний запис цієї вибірки збігається з першим записом другої сторінки загального пошуку."
+      },
+      "sloboda": {
+        "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%A1%D0%BB%D0%BE%D0%B1%D0%BE%D0%B4%D1%81%D0%BA%D0%BE&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+        "pages": 3,
+        "hits": 43
+      }
+    },
+    "distinct_cases": 6317,
+    "records_by_inventory": {
+      "16": 203,
+      "17": 447,
+      "18": 249,
+      "19": 302,
+      "20": 266,
+      "21": 128,
+      "22": 277,
+      "23": 794,
+      "24": 246,
+      "25": 390,
+      "26": 229,
+      "27": 449,
+      "28": 209,
+      "29": 534,
+      "30": 237,
+      "31": 181,
+      "32": 173,
+      "33": 189,
+      "34": 146,
+      "35": 247,
+      "36": 383,
+      "37": 38
+    },
+    "records_by_region": {
+      "Катеринославська губернія": 1442,
+      "Харківська губернія": 2459,
+      "Херсонська губернія": 2448,
+      "Слобідсько-Українська губернія": 1
+    },
+    "excluded_cases": {
+      "rgia-1343-24-342": {
+        "source": "https://fgurgia.ru/object/2383549253",
+        "reason": "Заголовок не встановлює належність справи до потрібної губернії."
+      },
+      "rgia-1343-24-459": {
+        "source": "https://fgurgia.ru/object/4534001",
+        "reason": "Заголовок не встановлює належність справи до потрібної губернії."
+      },
+      "rgia-1343-31-2165": {
+        "source": "https://fgurgia.ru/object/2376730487",
+        "reason": "Заголовок не встановлює належність справи до потрібної губернії."
+      },
+      "rgia-1343-31-2261": {
+        "source": "https://fgurgia.ru/object/2376732279",
+        "reason": "Заголовок не встановлює належність справи до потрібної губернії."
+      },
+      "rgia-1343-31-2263": {
+        "source": "https://fgurgia.ru/object/2376732339",
+        "reason": "Заголовок не встановлює належність справи до потрібної губернії."
+      },
+      "rgia-1343-31-2264": {
+        "source": "https://fgurgia.ru/object/2376732359",
+        "reason": "Заголовок не встановлює належність справи до потрібної губернії."
+      },
+      "rgia-1343-31-2265": {
+        "source": "https://fgurgia.ru/object/2376732379",
+        "reason": "Заголовок не встановлює належність справи до потрібної губернії."
+      },
+      "rgia-1343-31-2941": {
+        "source": "https://fgurgia.ru/object/2376746104",
+        "reason": "Заголовок не встановлює належність справи до потрібної губернії."
+      },
+      "rgia-1343-36-26338": {
+        "source": "https://fgurgia.ru/object/2392138384",
+        "reason": "Заголовок не встановлює належність справи до потрібної губернії."
+      },
+      "rgia-1343-36-26339": {
+        "source": "https://fgurgia.ru/object/2392138404",
+        "reason": "Заголовок не встановлює належність справи до потрібної губернії."
+      },
+      "rgia-1343-37-29806 А": {
+        "source": "https://fgurgia.ru/object/205855562",
+        "reason": "Заголовок не встановлює належність справи до потрібної губернії."
+      },
+      "rgia-1343-37-30054": {
+        "source": "https://fgurgia.ru/object/2392071908",
+        "reason": "Заголовок не встановлює належність справи до потрібної губернії."
+      },
+      "rgia-1343-37-30600": {
+        "source": "https://fgurgia.ru/object/2392093582",
+        "reason": "Заголовок не встановлює належність справи до потрібної губернії."
+      }
+    },
+    "archive_scan_checks": {
+      "rgia-1343-18-4753": {
+        "source": "https://fgurgia.ru/object/2374744632",
+        "access": "Архів зазначає наявність сканів. У відкритій картці вкладення відсутні."
+      },
+      "rgia-1343-22-2021": {
+        "source": "https://fgurgia.ru/object/2376540380",
+        "access": "Архів зазначає наявність сканів. У відкритій картці вкладення відсутні."
+      },
+      "rgia-1343-36-21212": {
+        "source": "https://fgurgia.ru/object/2391981244",
+        "access": "Архів зазначає наявність сканів. У відкритій картці вкладення відсутні."
+      }
+    },
+    "open_case_copies": {
+      "rgia-1343-18-4779": {
+        "source": "https://uk.wikisource.org/wiki/Файл:%D0%A0%D0%93%D0%98%D0%90_1343-18-4779_%D0%94%D0%B2%D0%BE%D1%80%D1%8F%D0%BD%D1%81%D0%BA%D0%BE%D0%B5_%D0%B4%D0%B5%D0%BB%D0%BE_%D0%92%D1%8B%D0%B3%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D1%85.pdf",
+        "pages": 28,
+        "method": "Шифр 1343/18/4779 і прізвище Виговських звірено на обкладинці цифрової копії."
+      }
+    },
+    "scan_search_scope": "Зіставлено публічні сторінки Вікіджерел і файли Вікісховища за архівним шифром. Перевірено фільтр наявності сканів у каталозі РГІА та пошук у FamilySearch. Для трьох інших справ, позначених як відскановані, відкритий перегляд не підтверджено.",
+    "official_inventories": {
+      "16": "https://fgurgia.ru/object/2849225",
+      "17": "https://fgurgia.ru/object/2849227",
+      "18": "https://fgurgia.ru/object/2849229",
+      "19": "https://fgurgia.ru/object/2849231",
+      "20": "https://fgurgia.ru/object/2849233",
+      "21": "https://fgurgia.ru/object/2849235",
+      "22": "https://fgurgia.ru/object/2849237",
+      "23": "https://fgurgia.ru/object/2849239",
+      "24": "https://fgurgia.ru/object/2849241",
+      "25": "https://fgurgia.ru/object/2849243",
+      "26": "https://fgurgia.ru/object/2849245",
+      "27": "https://fgurgia.ru/object/2849247",
+      "28": "https://fgurgia.ru/object/2849249",
+      "29": "https://fgurgia.ru/object/2849251",
+      "30": "https://fgurgia.ru/object/2849253",
+      "31": "https://fgurgia.ru/object/2849255",
+      "32": "https://fgurgia.ru/object/2849257",
+      "33": "https://fgurgia.ru/object/2849259",
+      "34": "https://fgurgia.ru/object/2849261",
+      "35": "https://fgurgia.ru/object/2849263",
+      "36": "https://fgurgia.ru/object/2849265",
+      "37": "https://fgurgia.ru/object/2849267"
+    },
+    "cases_with_digital_links": 1
+  },
+  "eastern_nobility_supplement": {
+    "reviewed_on": "2026-11-26",
+    "rgia": {
+      "inventories": [
+        "45",
+        "56",
+        "57",
+        "58"
+      ],
+      "cases_checked_for_public_attachments": [
+        "rgia-1343-45-608",
+        "rgia-1343-45-667",
+        "rgia-1343-45-637",
+        "rgia-1343-45-696",
+        "rgia-1343-45-638",
+        "rgia-1343-45-697",
+        "rgia-1343-56-537",
+        "rgia-1343-57-70",
+        "rgia-1343-57-314",
+        "rgia-1343-57-80",
+        "rgia-1343-58-575",
+        "rgia-1343-58-203",
+        "rgia-1343-58-204",
+        "rgia-1343-58-205",
+        "rgia-1343-58-206",
+        "rgia-1343-58-225 А",
+        "rgia-1343-58-226",
+        "rgia-1343-58-227",
+        "rgia-1343-58-228",
+        "rgia-1343-58-229",
+        "rgia-1343-58-230",
+        "rgia-1343-58-231",
+        "rgia-1343-58-225 Б"
+      ],
+      "county_queries": [
+        {
+          "term": "Бахмутск",
+          "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%91%D0%B0%D1%85%D0%BC%D1%83%D1%82%D1%81%D0%BA&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+          "status": "complete",
+          "pages": 1,
+          "hits": 0,
+          "gaps": []
+        },
+        {
+          "term": "Мариупольск",
+          "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%9C%D0%B0%D1%80%D0%B8%D1%83%D0%BF%D0%BE%D0%BB%D1%8C%D1%81%D0%BA&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+          "status": "complete",
+          "pages": 1,
+          "hits": 2,
+          "gaps": []
+        },
+        {
+          "term": "Славяносербск",
+          "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%A1%D0%BB%D0%B0%D0%B2%D1%8F%D0%BD%D0%BE%D1%81%D0%B5%D1%80%D0%B1%D1%81%D0%BA&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+          "status": "complete",
+          "pages": 1,
+          "hits": 0,
+          "gaps": []
+        },
+        {
+          "term": "Славяно-Сербск",
+          "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%A1%D0%BB%D0%B0%D0%B2%D1%8F%D0%BD%D0%BE-%D0%A1%D0%B5%D1%80%D0%B1%D1%81%D0%BA&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+          "status": "complete",
+          "pages": 1,
+          "hits": 1,
+          "gaps": []
+        },
+        {
+          "term": "Старобельск",
+          "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%A1%D1%82%D0%B0%D1%80%D0%BE%D0%B1%D0%B5%D0%BB%D1%8C%D1%81%D0%BA&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+          "status": "complete",
+          "pages": 1,
+          "hits": 1,
+          "gaps": []
+        },
+        {
+          "term": "Изюмск",
+          "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%98%D0%B7%D1%8E%D0%BC%D1%81%D0%BA&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+          "status": "complete",
+          "pages": 1,
+          "hits": 7,
+          "gaps": []
+        },
+        {
+          "term": "Купянск",
+          "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%9A%D1%83%D0%BF%D1%8F%D0%BD%D1%81%D0%BA&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+          "status": "complete",
+          "pages": 1,
+          "hits": 1,
+          "gaps": []
+        },
+        {
+          "term": "Ахтырск",
+          "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%90%D1%85%D1%82%D1%8B%D1%80%D1%81%D0%BA&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+          "status": "complete",
+          "pages": 1,
+          "hits": 1,
+          "gaps": []
+        },
+        {
+          "term": "Сумского уезда",
+          "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%A1%D1%83%D0%BC%D1%81%D0%BA%D0%BE%D0%B3%D0%BE+%D1%83%D0%B5%D0%B7%D0%B4%D0%B0&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+          "status": "complete",
+          "pages": 1,
+          "hits": 0,
+          "gaps": []
+        },
+        {
+          "term": "Лебединск",
+          "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%9B%D0%B5%D0%B1%D0%B5%D0%B4%D0%B8%D0%BD%D1%81%D0%BA&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+          "status": "complete",
+          "pages": 1,
+          "hits": 15,
+          "gaps": []
+        },
+        {
+          "term": "Бердянск",
+          "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%91%D0%B5%D1%80%D0%B4%D1%8F%D0%BD%D1%81%D0%BA&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+          "status": "complete",
+          "pages": 2,
+          "hits": 34,
+          "gaps": []
+        },
+        {
+          "term": "Мелитопольск",
+          "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%9C%D0%B5%D0%BB%D0%B8%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C%D1%81%D0%BA&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+          "status": "complete",
+          "pages": 1,
+          "hits": 2,
+          "gaps": []
+        },
+        {
+          "term": "Павлоградск",
+          "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+          "status": "complete",
+          "pages": 1,
+          "hits": 4,
+          "gaps": []
+        },
+        {
+          "term": "Александровского уезда",
+          "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE+%D1%83%D0%B5%D0%B7%D0%B4%D0%B0&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+          "status": "complete",
+          "pages": 1,
+          "hits": 0,
+          "gaps": []
+        },
+        {
+          "term": "Новомосковск",
+          "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%9D%D0%BE%D0%B2%D0%BE%D0%BC%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+          "status": "unread_first_page"
+        },
+        {
+          "term": "Волчанск",
+          "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%92%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D1%81%D0%BA&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+          "status": "complete",
+          "pages": 1,
+          "hits": 8,
+          "gaps": []
+        },
+        {
+          "term": "Змиевск",
+          "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%97%D0%BC%D0%B8%D0%B5%D0%B2%D1%81%D0%BA&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+          "status": "complete",
+          "pages": 1,
+          "hits": 11,
+          "gaps": []
+        },
+        {
+          "term": "Богодуховск",
+          "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%91%D0%BE%D0%B3%D0%BE%D0%B4%D1%83%D1%85%D0%BE%D0%B2%D1%81%D0%BA&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+          "status": "complete",
+          "pages": 1,
+          "hits": 0,
+          "gaps": []
+        },
+        {
+          "term": "Славянского уезда",
+          "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%A1%D0%BB%D0%B0%D0%B2%D1%8F%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE+%D1%83%D0%B5%D0%B7%D0%B4%D0%B0&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+          "status": "complete",
+          "pages": 1,
+          "hits": 0,
+          "gaps": []
+        },
+        {
+          "term": "Новомосковского уезда",
+          "source": "https://fgurgia.ru/search?type=custom&searchObjectType=DOCUMENTS&customSearchUniqueId=&p0.v=1343&p0.c=3413&p0.a=1590&p0.t=&p0.d=&p1.v=&p1.c=3413&p1.a=201891708&p1.t=&p1.d=&p2.v=&p2.c=12&p2.a=2385082539&p2.t=&p2.d=&p3.v=&p3.c=12&p3.a=1594&p3.t=&p3.d=&p4.v=%D0%9D%D0%BE%D0%B2%D0%BE%D0%BC%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE+%D1%83%D0%B5%D0%B7%D0%B4%D0%B0&p4.c=12&p4.a=1596&p4.t=&p4.d=&p5.v=&p5.c=10&p5.a=2434&p5.t=&p5.d=",
+          "status": "complete",
+          "pages": 1,
+          "hits": 0,
+          "gaps": []
+        }
+      ],
+      "method": "Справи відібрано за зв’язком із зарахуванням до дворянства, родовідними книгами та ревізією дворянських прав. Перевірено вкладення в офіційних картках."
+    },
+    "inventories": [
+      {
+        "archive": "daho",
+        "fond": "758",
+        "opis": "1",
+        "source": "https://archives.kh.gov.ua/wp-content/uploads/2019/10/%D0%A4-758.pdf",
+        "inventory_entries_reviewed": 8
+      },
+      {
+        "archive": "cdiak",
+        "fond": "1923",
+        "opis": "1",
+        "source": "https://cdiak.archives.gov.ua/files/f.1923op.0001.pdf",
+        "snapshot": "https://web.archive.org/web/20241107154433id_/https://cdiak.archives.gov.ua/files/f.1923op.0001.pdf",
+        "reviewed_pdf_pages": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "archive": "cdiak",
+        "fond": "1918",
+        "opis": "1",
+        "source": "https://cdiak.archives.gov.ua/files/f.1918op.0001.pdf",
+        "reviewed_pdf_pages": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "archive": "cdiak",
+        "fond": "1920",
+        "opis": "1",
+        "source": "https://cdiak.archives.gov.ua/files/f.1920op.0001.pdf",
+        "reviewed_pdf_pages": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "archive": "cdiak",
+        "fond": "1922",
+        "opis": "1",
+        "source": "https://cdiak.archives.gov.ua/files/f.1922op.0001.pdf",
+        "reviewed_pdf_pages": [
+          4
+        ]
+      },
+      {
+        "archive": "cdiak",
+        "fond": "1924",
+        "opis": "1",
+        "source": "https://cdiak.archives.gov.ua/files/f.1924op.0001.pdf",
+        "reviewed_pdf_pages": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "archive": "cdiak",
+        "fond": "1709",
+        "opis": "2",
+        "volumes": [
+          {
+            "source": "https://cdiak.archives.gov.ua/files/f.1709op.0002t.01.pdf",
+            "reviewed_pdf_pages": [
+              82,
+              86,
+              124
+            ]
+          },
+          {
+            "source": "https://cdiak.archives.gov.ua/files/f.1709op.0002t.02.pdf",
+            "reviewed_pdf_pages": [
+              50,
+              51
+            ]
+          }
+        ],
+        "note": "Вибірка. Заголовки справ 911 і 912 наведено за описом. Абеткові списки в цих справах засвідчені археографічними публікаціями."
+      }
+    ],
+    "regional_archive_leads": [
+      {
+        "source": "https://old-dn.archives.gov.ua/fondy/spis_fondf_ukr.htm",
+        "fonds": [
+          "252",
+          "253",
+          "254"
+        ],
+        "note": "Описи фондів згодом звірено. Результати наведено в розділі про Донецький архів."
+      },
+      {
+        "source": "https://undiasd.archives.gov.ua/doc/reestr%20vtrachenux-1.pdf",
+        "fonds": [
+          "225",
+          "227"
+        ],
+        "note": "Катеринославський губернський предводитель дворянства і Катеринославське дворянське депутатське зібрання вказані в реєстрі втрачених фондів Держархіву Дніпропетровської області."
+      }
+    ],
+    "unverified_holdings": {
+      "cdiak-1709-2-1364": "В офіційному описі заголовок стосується училищ і вчителів. Опубліковане посилання на список дворян потребує перевірки аркуша 54.",
+      "cdiak-1920-1-55": "В описі є згадка про свідоцтво сержанта Пенькіна, із позначкою про вибуття.",
+      "cdiak-1920-1-65": "В описі є справа про подання доказів дворянського походження, із позначкою про вибуття.",
+      "cdiak-1920-1-66": "В описі є справа про підтвердження походження дворянина Бєлоусова, із позначкою про вибуття."
+    },
+    "published_extracts": {
+      "cases": [
+        "cdiak-1709-2-911",
+        "cdiak-1709-2-912",
+        "cdiak-1709-2-2023"
+      ],
+      "surname_links": 62,
+      "note": "Внесено прізвища осіб, для яких у публікаціях наведено щонайменше номер аркуша. Зв’язок позначає згадку особи у справі. Повні списки в оригіналах не звірено."
+    },
+    "recovered_case_copy": {
+      "case": "daho-14-11-8",
+      "source": "https://web.archive.org/web/20250701141256id_/https://daho.archives.gov.ua/%D1%8414-11-8.zip",
+      "note": "Зіставлено офіційне посилання, назву каталогу ZIP, перелік 79 JPEG та обкладинку п’ятої частини родовідної книги."
+    },
+    "records_by_archive": {
+      "daho": 3,
+      "cdiak": 27,
+      "rgia": 23
+    }
+  },
+  "donetsk_nobility": {
+    "reviewed_on": "2026-11-26",
+    "official_fund_list_snapshot": "https://web.archive.org/web/20220707171831id_/https://old-dn.archives.gov.ua/fondy/spis_fondf_ukr.htm",
+    "annotated_register": "https://dn.archives.gov.ua/fondy/reestr_do_1917.pdf",
+    "inventories": [
+      {
+        "fond": "252",
+        "opis": "1",
+        "source": "https://old-dn.archives.gov.ua/fondy/opisi/f-252.rtf",
+        "snapshot": "https://web.archive.org/web/20220423170733id_/https://old-dn.archives.gov.ua/fondy/opisi/f-252.rtf",
+        "official_file_sha256": "9002a9fa2c1f7239e2d0def1bc42d8804222c6ccaf51ce672d5243bdf30c4a5b",
+        "rows_reviewed": 2,
+        "digitized_count_in_fund_list": 0,
+        "scan_marks_in_inventory": [],
+        "selected": [
+          "1"
+        ]
+      },
+      {
+        "fond": "253",
+        "opis": "1",
+        "source": "https://old-dn.archives.gov.ua/fondy/opisi/f-253.rtf",
+        "snapshot": "https://web.archive.org/web/20220423170737id_/https://old-dn.archives.gov.ua/fondy/opisi/f-253.rtf",
+        "official_file_sha256": "bd96bfe40be0fe22f76775ab8199ee01e5a10c2c284baf66151fff58d7c11be0",
+        "rows_reviewed": 10,
+        "digitized_count_in_fund_list": 1,
+        "scan_marks_in_inventory": [],
+        "selected": [
+          "2",
+          "4",
+          "5",
+          "7",
+          "8",
+          "9"
+        ]
+      },
+      {
+        "fond": "254",
+        "opis": "1",
+        "source": "https://old-dn.archives.gov.ua/fondy/opisi/f-254.rtf",
+        "snapshot": "https://web.archive.org/web/20220423170742id_/https://old-dn.archives.gov.ua/fondy/opisi/f-254.rtf",
+        "official_file_sha256": "5e54cd0a7ddb5bb88a46ddf83e55f52eb2f8f3e25903bb50fb29c80230169b20",
+        "rows_reviewed": 65,
+        "digitized_count_in_fund_list": 4,
+        "scan_marks_in_inventory": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "selected": [
+          "3",
+          "4",
+          "5",
+          "6",
+          "10",
+          "17",
+          "23",
+          "26",
+          "32",
+          "33",
+          "38",
+          "39",
+          "43",
+          "48",
+          "51",
+          "53",
+          "54",
+          "56",
+          "57",
+          "58",
+          "59",
+          "60",
+          "61",
+          "63"
+        ]
+      }
+    ],
+    "method": "Заголовки та прізвища звірено з трьома офіційними описами. Відібрано матеріали про дворянську гідність, списки дворян, титули, опіку та спадщину, а також журнали дворянських опік. Прізвище в заголовку означає згадку особи у справі.",
+    "case_scan_search": "У фонді 254 позначено оцифрованими справи 1–4. У фондовому списку для фонду 253 зазначено одну цифрову копію без номера справи. Прямі відкриті посилання на скани справ у межах перевірки не підтверджено.",
+    "inventory_reading_notes": {
+      "254-1-3": "В архівному заголовку журналу вказано 1784 рік, у графі дат опису вказано 1787 рік.",
+      "254-1-26": "У заголовку опису помилково вказано 1972 рік як рік рахункової книги. У назві збережено зміст без цього року.",
+      "254-1-56": "У заголовку опису помилково вказано 1973 рік як рік рахункової книги. У назві збережено зміст без цього року."
+    },
+    "records_by_fond": {
+      "252": 1,
+      "253": 6,
+      "254": 24
+    },
+    "cases_with_digital_links": 0
+  },
   "alphabetical_indexes": {
-    "candidate_count": 75,
+    "candidate_count": 89,
     "target_cases": 11,
     "links": 897,
     "structured_indexes": {
@@ -6743,6 +7585,24 @@
       }
     },
     "catalogue_candidates": [
+      {
+        "case": "rgia-1343-45-637",
+        "title": "Абетковий покажчик вирішених дворянських справ Харківської губернії",
+        "archive": "rgia",
+        "has_digital_link": false
+      },
+      {
+        "case": "rgia-1343-45-638",
+        "title": "Абетковий покажчик вирішених дворянських справ Херсонської губернії",
+        "archive": "rgia",
+        "has_digital_link": false
+      },
+      {
+        "case": "rgia-1343-45-608",
+        "title": "Абеткові покажчики дворянських справ Катеринославської губернії",
+        "archive": "rgia",
+        "has_digital_link": false
+      },
       {
         "case": "dahmo-230-1-332",
         "title": "Алфавит бумаг за 1855 г.",
@@ -7221,16 +8081,82 @@
         "has_digital_link": true
       },
       {
+        "case": "cdiak-481-1-274",
+        "title": "Іменний алфавіт дворян першого й другого розрядів Волинської губернії. Літера И",
+        "archive": "cdiak",
+        "has_digital_link": false
+      },
+      {
+        "case": "cdiak-481-1-275",
+        "title": "Іменний алфавіт дворян першого й другого розрядів Волинської губернії. Літера К",
+        "archive": "cdiak",
+        "has_digital_link": false
+      },
+      {
+        "case": "cdiak-481-1-276",
+        "title": "Іменний алфавіт дворян першого й другого розрядів Волинської губернії. Літера М",
+        "archive": "cdiak",
+        "has_digital_link": false
+      },
+      {
         "case": "cdiak-481-1-277",
         "title": "Іменний алфавіт дворян першого й другого розрядів Волинської губернії. Літера Н",
         "archive": "cdiak",
         "has_digital_link": true
       },
       {
+        "case": "cdiak-481-1-278",
+        "title": "Іменний алфавіт дворян першого й другого розрядів Волинської губернії. Літера О",
+        "archive": "cdiak",
+        "has_digital_link": false
+      },
+      {
         "case": "cdiak-481-1-279",
         "title": "Іменний алфавіт дворян першого й другого розрядів Волинської губернії. Літера П",
         "archive": "cdiak",
         "has_digital_link": true
+      },
+      {
+        "case": "cdiak-481-1-280",
+        "title": "Іменний алфавіт дворян першого й другого розрядів Волинської губернії. Літера Р",
+        "archive": "cdiak",
+        "has_digital_link": false
+      },
+      {
+        "case": "cdiak-481-1-281",
+        "title": "Іменний алфавіт дворян першого й другого розрядів Волинської губернії. Літера С",
+        "archive": "cdiak",
+        "has_digital_link": false
+      },
+      {
+        "case": "cdiak-481-1-282",
+        "title": "Іменний алфавіт дворян першого й другого розрядів Волинської губернії. Літера Т",
+        "archive": "cdiak",
+        "has_digital_link": false
+      },
+      {
+        "case": "cdiak-481-1-273",
+        "title": "Іменний алфавіт дворян першого й другого розрядів Волинської губернії. Літери Д, Е, Ж, З",
+        "archive": "cdiak",
+        "has_digital_link": false
+      },
+      {
+        "case": "cdiak-481-1-283",
+        "title": "Іменний алфавіт дворян першого й другого розрядів Волинської губернії. Літери У, Х, Ф за рішеннями 1801–1803 років",
+        "archive": "cdiak",
+        "has_digital_link": false
+      },
+      {
+        "case": "cdiak-481-1-284",
+        "title": "Іменний алфавіт дворян першого й другого розрядів Волинської губернії. Літери Ц, Ч, Ш, Щ",
+        "archive": "cdiak",
+        "has_digital_link": false
+      },
+      {
+        "case": "cdiak-481-1-285",
+        "title": "Іменний алфавіт дворян першого й другого розрядів Волинської губернії. Літери Ю, Я",
+        "archive": "cdiak",
+        "has_digital_link": false
       }
     ]
   }
