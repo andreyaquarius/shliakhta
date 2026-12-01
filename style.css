@@ -48,3 +48,9 @@
   .under-book .turn-controls { order: -1; }
   .under-book .book-sound { min-height: 44px; }
 }
+
+.case-metadata.archive-signature { grid-template-columns: minmax(0, 1fr); }
+.case-metadata.archive-signature dd {
+  font-size: clamp(15px, 2vw, 22px);
+  overflow-wrap: anywhere;
+}
