@@ -714,7 +714,7 @@ window.addEventListener('hashchange',()=>{
 });
 async function init(){
  try{
-  const response=await fetch('catalog.json?v=dako-782-scans-20261202');
+  const response=await fetch('catalog.json?v=cdial-165-3-first-files-20261202');
   if(!response.ok)throw new Error('catalog');
   records=await response.json();
   for(const record of records){

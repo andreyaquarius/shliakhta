@@ -5930,12 +5930,12 @@
   "archive_links": {
     "official_archive_links": 43533,
     "cases_with_digital_links": {
+      "cdial": 52,
       "dako": 5841,
       "dahmo": 4628,
       "dazho": 5753,
       "dacho": 702,
       "cdiak": 15,
-      "cdial": 24,
       "agad": 57,
       "rgia": 1,
       "dakherson": 1,
@@ -19261,10 +19261,21 @@
     "catalogued_cases": 5369,
     "new_cases": 4078,
     "cases_with_surnames": 5366,
-    "cases_with_familysearch_items": 18,
+    "cases_with_familysearch_items": 46,
     "cases_with_familysearch_films": 5309,
-    "cases_with_familysearch_links": 5323,
-    "inventory_cases_with_familysearch_matches": 5323
+    "cases_with_familysearch_links": 5351,
+    "inventory_cases_with_familysearch_matches": 5351,
+    "early_familysearch_review": {
+      "checked_on": "2026-12-02",
+      "film": "007811393",
+      "cases_with_item_links": 28,
+      "match_basis": [
+        "ordered_film_segments",
+        "inventory_dates",
+        "inventory_leaves"
+      ],
+      "frame_access_verified": false
+    }
   },
   "foreign_nobility": {
     "reviewed_on": "2026-12-01",
