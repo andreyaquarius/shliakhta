@@ -23,7 +23,7 @@ const archives = {
  rgia:{short:'РГІА',name:'Російський державний історичний архів',fund:'Департамент Герольдії Правительствуючого Сенату',fond:'1343',url:'https://fgurgia.ru/search',note:'Іменні справи з описів 16–37, родовідні книги з опису 51, абеткові покажчики й матеріали ревізій дворянства з описів 45 та 56–58.'},
  agad:{short:'АГАД',name:'Головний архів давніх актів у Варшаві',region:'Польща',fund:'Герольдія Королівства Польського',fundNames:{'1':'Збірка пергаментних документів','2':'Збірка паперових документів','4':'Коронна метрика','388':'Збірка Александра Чоловського','399':'Акти осіб і родин','448':'Архів Павловських'},fondLabel:'ШЛЯХЕТСЬКІ СПРАВИ ТА ГРАМОТИ',url:'https://www.agad.gov.pl/inwentarze/hero219x.xml',note:'Записи Коронної метрики про надання й підтвердження шляхетства, матеріали Герольдії та родові документи.'},
  ank:{short:'НАК',name:'Національний архів у Кракові',region:'Польща',fund:'Архів Адама Богуша',fond:'1416',url:'https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/33334',note:'Родові документи Богушів із доказами шляхетства волинської гілки.'},
- oesta:{short:'АДА',name:'Австрійський державний архів у Відні',region:'Галичина й Буковина',fund:'Архів шляхетства',fondLabel:'ЗАГАЛЬНИЙ АДМІНІСТРАТИВНИЙ АРХІВ',url:'https://www.archivinformationsystem.at/archivplansuche.aspx?ID=3604382',note:'Іменні справи про визнання й надання шляхетства та реєстри шляхти Галичини й Буковини.'},
+ oesta:{short:'АДА',name:'Австрійський державний архів у Відні',region:'Галичина й Буковина',fund:'Архів шляхетства',fondLabel:'ЗАГАЛЬНИЙ АДМІНІСТРАТИВНИЙ АРХІВ',url:'https://www.oesta.gv.at/ueber-uns/abteilungen/allgemeines-verwaltungsarchiv-finanz-und-hofkammerarchiv.html',requestUrl:'https://www.oesta.gv.at/benutzung/kontakt.html',unavailableCatalogue:{host:'archivinformationsystem.at',notice:'Онлайн-каталог архіву не відкривався під час перевірки 2 грудня 2026 р.'},note:'Іменні справи про визнання й надання шляхетства та реєстри шляхти Галичини й Буковини.'},
  lost:{short:'ДАДнО · історична згадка',name:'Державний архів Дніпропетровської області',region:'Катеринославська губернія',fund:'Катеринославське дворянське депутатське зібрання',fond:'227',url:'https://undiasd.archives.gov.ua/doc/reestr%20vtrachenux-1.pdf',status:'У реєстрі втрачених фондів',note:"Ф. 227 наведений у державному реєстрі втрачених фондів, с. 143: 29 справ за 1851–1916 рр. Історична згадка збережена в реєстрі джерел; доступних справ із цього фонду до книги не додано."}
 };
 let records=[],filtered=[],selected=null,page=0,letter='',savedOnly=false,listMode=false;
@@ -96,6 +96,14 @@ function caseNumber(value,archive){
 const kindLabels={personal:'Іменна або родова справа',reference:'Довідковий матеріал',unknown:'Справа'};
 const surnameMatches=(entry,terms)=>[entry.display_name||entry.name,entry.name].some(name=>terms.every(term=>normalizeSurname(name).includes(term)));
 const archiveLabel=r=>({case:'Картка справи в архіві',inventory:'Опис на сайті архіву',fund:'Довідка архіву'})[r.archive_scope];
+function archiveAccess(record){
+ const archive=archives[record.archive];
+ const outage=archive.unavailableCatalogue;
+ if(outage&&new URL(record.source).hostname.replace(/^www\./,'')===outage.host){
+  return {url:archive.requestUrl,label:'Як подати запит до архіву',notice:outage.notice};
+ }
+ return {url:record.source,label:archiveLabel(record)};
+}
 const inventoryScanLabel=url=>({
  'uk.wikisource.org':'Скан опису у Вікіджерелах',
  'web.archive.org':'Збережена копія опису',
@@ -180,16 +188,17 @@ function caseMarkup(r){
   : `<dl class="case-metadata"><div><dt>ФОНД</dt><dd>${esc(r.fond)}</dd></div><div><dt>ОПИС</dt><dd>${esc(r.opis)}</dd></div><div><dt>СПРАВА</dt><dd>${esc(r.number)}</dd></div></dl>`;
  const archiveCopy=r.digital_sources?.[0];
  const containingFilm=r.familysearch_films?.[0];
+ const access=archiveAccess(r);
  const savedDescription=r.archive_scope==='inventory'&&r.inventory_scan?.startsWith('https://web.archive.org/web/')
   ?r.inventory_scan:null;
  const descriptionLinks=savedDescription
   ? documentLink(savedDescription,icon('book')+inventoryScanLabel(savedDescription),'source-link')+
-    documentLink(r.source,archiveLabel(r),'archive-description-link')
-  : documentLink(r.source,icon('book')+archiveLabel(r),'source-link')+
+    documentLink(access.url,access.label,'archive-description-link')
+  : documentLink(access.url,icon('book')+access.label,'source-link')+
     (r.inventory_scan?documentLink(r.inventory_scan,inventoryScanLabel(r.inventory_scan),'archive-description-link'):'');
  const links=archiveCopy||containingFilm
   ? documentLink(archiveCopy||containingFilm,icon('book')+(containingFilm&&!archiveCopy?'Плівка зі справою у FamilySearch':scanLabel(archiveCopy,r)),'source-link')+
-    documentLink(savedDescription||r.source,savedDescription?inventoryScanLabel(savedDescription):archiveLabel(r),'archive-description-link')
+    documentLink(savedDescription||access.url,savedDescription?inventoryScanLabel(savedDescription):access.label,'archive-description-link')
   : descriptionLinks;
  return `<div class="running-head case-running"><span>${esc((r.region||a.region).toLocaleUpperCase('uk-UA'))} · ${r.signature?esc(a.short):`ФОНД ${esc(r.fond)}`}</span><button class="save-case ${saved.has(r.id)?'saved':''}" id="saveCase" aria-label="${saved.has(r.id)?'Видалити із закладок':'Зберегти у закладки'}" aria-pressed="${saved.has(r.id)}" title="Зберегти справу">${icon('mark')}</button></div>
  <div class="case-reading${compact?' case-reading-compact':''}">
@@ -200,7 +209,7 @@ function caseMarkup(r){
  ${facts.length?`<div class="case-facts">${facts.map(value=>`<span>${esc(value)}</span>`).join('')}</div>`:''}
  </div>
  <div class="archive-place"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5M4 9h16M5 10v9m5-9v9m4-9v9m5-9v9M2 22h20M3 19h18"/></svg><div><strong>${esc(a.name)}</strong><p>${esc(a.fundNames?.[r.fond]||a.fund)}</p></div></div>
- <div class="case-actions"><div class="case-document-links">${links}</div><button class="copy-button" id="copyCitation" aria-label="Скопіювати архівне посилання" title="Скопіювати архівне посилання">${icon('copy')}</button></div>
+ <div class="case-actions"><div class="case-document-links">${links}${access.notice?`<p class="case-source-notice">${esc(access.notice)}</p>`:''}</div><button class="copy-button" id="copyCitation" aria-label="Скопіювати архівне посилання" title="Скопіювати архівне посилання">${icon('copy')}</button></div>
  <div class="case-foot"><span class="case-detail-links"><button class="source-detail" id="caseSources">Джерела справи</button>${r.index_references?.length?'<button class="source-detail" id="caseIndexReferences">Іменний покажчик</button>':''}${r.surname_index?`<button class="source-detail" id="caseSurnames">Прізвища зі списку родів (${format(r.surname_index.verified_names)})</button>`:''}</span><span>Сторінка ${format(bookOrdinal(r)+1)}</span></div>${pageGrips}`;
 }
 const pageGrips='<span class="page-grip" aria-hidden="true"></span><span class="page-grip page-grip-left mobile-grip" aria-hidden="true"></span>';
@@ -484,6 +493,7 @@ book.addEventListener('click',event=>{
 $('turnTitle').onclick=()=>turn(1);
 $('previousCase').onclick=()=>turn(-1);$('nextCase').onclick=()=>turn(1);
 function caseSourcesMarkup(r){
+ const access=archiveAccess(r);
  const copyLinks=(r.digital_sources||[]).map((url,i)=>`<li>${documentLink(url,scanLabel(url,r)+(r.digital_sources.length>1?' · '+(i+1):''))}</li>`);
  const filmLinks=(r.familysearch_films||[]).map(url=>`<li>${documentLink(url,'Плівка '+url.split('/').at(-1)+' у FamilySearch')}</li>`);
  const variants=(r.source_variants||[]).map(variant=>{
@@ -494,7 +504,9 @@ function caseSourcesMarkup(r){
  }).filter(Boolean);
  const additional=(r.additional_sources||[]).filter(url=>!r.source_variants?.some(variant=>variant.source===url));
  const additionalLinks=additional.map((url,i)=>`<li>${documentLink(url,'Додаткове джерело архіву'+(additional.length>1?' '+(i+1):''))}</li>`);
- return `<div class="dialog-prose"><p>${documentLink(r.source,archiveLabel(r))}</p>
+ return `<div class="dialog-prose"><p>${documentLink(access.url,access.label)}</p>
+ ${access.notice?`<p>${esc(access.notice)} Для запиту вкажіть шифр <strong>${esc(r.signature)}</strong>.</p>
+ <p>${documentLink(r.source,'Спробувати відкрити запис в AIS')}</p>`:''}
  ${r.inventory_scan?`<p>${documentLink(r.inventory_scan,inventoryScanLabel(r.inventory_scan))}</p>`:''}
  ${variants.length?`<h3>Інші відомості за тим самим шифром</h3><ul>${variants.join('')}</ul>`:''}
  ${r.parallel_locations?.length?`<h3>Інші записи цього акта</h3><ul>${r.parallel_locations.map(location=>`<li>${esc(location)}</li>`).join('')}</ul>`:''}
