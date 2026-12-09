@@ -260,7 +260,12 @@ function choose(id,scroll=true){
  renderIndex();renderCase();history.replaceState(null,'',`#${encodeURIComponent(r.id)}`);
  if(scroll&&mobileBook.matches)casePage.scrollIntoView({behavior:reducedMotion.matches?'auto':'smooth',block:'start'});
 }
-function reset(){savedOnly=false;letter='';$('search').value='';$('archiveFilter').value='';$('verificationFilter').value='';$('kindFilter').value='';history.replaceState(null,'',location.pathname);filterRecords();}
+function reset({archive='',keepAddress=false}={}){
+ savedOnly=false;letter='';$('search').value='';$('archiveFilter').value=archive;
+ $('verificationFilter').value='';$('kindFilter').value='';
+ if(!keepAddress)history.replaceState(null,'',location.pathname);
+ filterRecords();
+}
 function updateViewButtons(){$('bookView').classList.toggle('selected',!listMode);$('listView').classList.toggle('selected',listMode);$('bookView').setAttribute('aria-pressed',String(!listMode));$('listView').setAttribute('aria-pressed',String(listMode));}
 function setView(list){cancelPageTurn();if(list&&titleOpen)setTitleOpen(false);listMode=list;book.classList.toggle('list-mode',list);updateViewButtons();updateTurnControls();page=0;renderIndex();}
 function toggleSaved(){savedOnly=!savedOnly;filterRecords();}
@@ -713,14 +718,25 @@ document.addEventListener('keydown',e=>{
  if(e.key==='ArrowRight'){e.preventDefault();turn(1);}
  if(e.key==='ArrowLeft'){e.preventDefault();turn(-1);}
 });
-function caseInAddress(){
- try { return recordsById.get(decodeURIComponent(location.hash.slice(1))); }
- catch { return undefined; }
+function openCatalogueLink(){
+ let fragment;
+ try { fragment=decodeURIComponent(location.hash.slice(1)); }
+ catch { return false; }
+ const archive=fragment.match(/^archive-([a-z]+)$/)?.[1];
+ if(fragment==='search'||(archive&&Object.hasOwn(archives,archive))){
+  openRoom({animate:false,focus:false,showIndex:true});
+  reset({archive,keepAddress:true});
+  $('search').focus({preventScroll:true});
+  return true;
+ }
+ const record=recordsById.get(fragment);
+ if(!record)return false;
+ openRoom({animate:false,focus:false,showIndex:true});
+ reset({keepAddress:true});
+ choose(record.id,false);
+ return true;
 }
-window.addEventListener('hashchange',()=>{
- const record=caseInAddress();
- if(record){openRoom({animate:false,focus:false,showIndex:true});reset();choose(record.id,false);}
-});
+window.addEventListener('hashchange',openCatalogueLink);
 async function init(){
  try{
   const response=await fetch('catalog.json?v=catalog-20261208-v3');
@@ -751,9 +767,7 @@ async function init(){
   saved=new Set([...saved].map(id=>recordsById.get(id)?.id||id));
   $('totalStat').textContent=format(records.length);
   $('archivesStat').textContent=new Set(records.map(r=>r.archive)).size;
-  filterRecords();
-  const linkedCase=caseInAddress();
-  if(linkedCase){openRoom({animate:false,focus:false,showIndex:true});choose(linkedCase.id,false);}
+  if(!openCatalogueLink())filterRecords();
  }catch{
   $('resultCount').textContent='Каталог не завантажився';
   $('indexList').innerHTML='<p class="empty">Не вдалося завантажити записи. Оновіть сторінку.</p>';

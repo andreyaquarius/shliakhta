@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://shliakhta.trekerrodu.com.ua/</loc>
-  </url>
+  <url><loc>https://shliakhta.trekerrodu.com.ua/</loc></url>
+  <url><loc>https://shliakhta.trekerrodu.com.ua/shliakhta/</loc></url>
+  <url><loc>https://shliakhta.trekerrodu.com.ua/dvorianske-pokhodzhennia/</loc></url>
+  <url><loc>https://shliakhta.trekerrodu.com.ua/poshuk-za-prizvyshchem/</loc></url>
+  <url><loc>https://shliakhta.trekerrodu.com.ua/arkhivy/</loc></url>
+  <url><loc>https://shliakhta.trekerrodu.com.ua/arkhivy/dako-782/</loc></url>
+  <url><loc>https://shliakhta.trekerrodu.com.ua/arkhivy/dazho-146/</loc></url>
+  <url><loc>https://shliakhta.trekerrodu.com.ua/arkhivy/dahmo-230/</loc></url>
+  <url><loc>https://shliakhta.trekerrodu.com.ua/arkhivy/cdial-165-3/</loc></url>
+  <url><loc>https://shliakhta.trekerrodu.com.ua/arkhivy/daho-14-11/</loc></url>
+  <url><loc>https://shliakhta.trekerrodu.com.ua/arkhivy/anrm-88/</loc></url>
 </urlset>

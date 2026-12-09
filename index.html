@@ -2,14 +2,24 @@
 <html lang="uk">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Шляхта — книга родової пам’яті</title>
-<meta name="description" content="Іменні справи шляхти та дворянства. Пошук за прізвищем, архівні шифри та першоджерела у цифровій книзі родової пам’яті.">
+<title>Шляхта України — пошук прізвищ і дворянських справ</title>
+<meta name="description" content="Знайдіть справи української шляхти й дворян за прізвищем. Архівні шифри, описи, родовідні книги та посилання на цифрові копії справ.">
 <link rel="canonical" href="https://shliakhta.trekerrodu.com.ua/">
+<meta property="og:site_name" content="Шляхта">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shliakhta.trekerrodu.com.ua/">
+<meta property="og:title" content="Шляхта України — пошук прізвищ і дворянських справ">
+<meta property="og:description" content="Архівні справи української шляхти й дворян. Пошук за прізвищем, родовідні книги, архівні описи та скани.">
+<meta property="og:image" content="https://shliakhta.trekerrodu.com.ua/genealogist-study.webp">
+<meta property="og:image:alt" content="Кімната генеалога з книгою на столі">
 <link rel="icon" href="emblem.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="genealogist-study.webp" media="(min-width: 661px)">
 <link rel="preload" as="image" href="genealogist-study-mobile.webp" media="(max-width: 660px)">
 <link rel="stylesheet" href="style.css?v=vienna-catalogue">
-<link rel="stylesheet" href="room.css?v=analytics">
+<link rel="stylesheet" href="room.css?v=search-20261209">
+<link rel="stylesheet" href="analytics.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Шляхта","url":"https://shliakhta.trekerrodu.com.ua/","inLanguage":"uk"}</script>
 </head>
 <body>
 <svg class="icon-defs" aria-hidden="true"><defs>
@@ -55,11 +65,20 @@
 </header>
 <main>
  <section class="room-landing" id="roomLanding" aria-labelledby="roomTitle">
-  <div class="room-heading"><h1 id="roomTitle">Кімната генеалога</h1><p>Архівні справи шляхетських і дворянських родів</p></div>
+  <div class="room-heading">
+   <h1 id="roomTitle">Каталог справ шляхти й дворянства</h1>
+   <p>Пошук родів за прізвищем, архівні описи та цифрові копії справ.</p>
+   <nav class="room-research-links" aria-label="Довідник дослідника">
+    <a href="./shliakhta/">Про шляхту</a>
+    <a href="./dvorianske-pokhodzhennia/">Дворянське походження</a>
+    <a href="./poshuk-za-prizvyshchem/">Як шукати рід</a>
+    <a href="./arkhivy/">Архівні фонди</a>
+   </nav>
+  </div>
   <div class="room-entrance"><button id="openRoomButton" type="button" aria-controls="readingRoom"><svg aria-hidden="true"><use href="#i-book"/></svg>Відкрити книгу</button><p>Натисніть на обкладинку або прокрутіть униз</p></div>
  </section>
  <div class="reading-room" id="readingRoom" hidden>
- <div class="reading-heading"><h1 id="readingTitle" tabindex="-1">Дворянська справа</h1><button class="close-book" id="closeBook" type="button"><svg aria-hidden="true"><use href="#i-close"/></svg>Закрити книгу</button></div>
+ <div class="reading-heading"><h2 id="readingTitle" tabindex="-1">Дворянська справа</h2><button class="close-book" id="closeBook" type="button"><svg aria-hidden="true"><use href="#i-close"/></svg>Закрити книгу</button></div>
  <section class="search-bar" aria-label="Пошук у каталозі">
   <div class="search-input"><svg><use href="#i-search"/></svg><input id="search" type="search" placeholder="Прізвище, ім’я або архівний шифр…" autocomplete="off" aria-label="Прізвище, ім’я або архівний шифр"><kbd>/</kbd></div>
   <label class="archive-select"><span class="sr-only">Архів</span><select id="archiveFilter"><option value="">Усі архіви в каталозі</option><option value="dako">Київська область · ДАКО</option><option value="dazho">Житомирська область · ДАЖО</option><option value="dacho">Чернігівська область · ДАЧО</option><option value="dahmo">Хмельницька область · ДАХмО</option><option value="dapo">Полтавська область · ДАПО</option><option value="daho">Харківська область · ДАХО</option><option value="dadono">Донецька область · ДАДоО</option><option value="daark">Автономна Республіка Крим · ДААРК</option><option value="dakherson">Херсонська область · ДАХО</option><option value="cdiak">Історичний архів у Києві · ЦДІАК</option><option value="cdial">Історичний архів у Львові · ЦДІАЛ</option><option value="dalo">Львівська область · ДАЛО</option><option value="dazko">Закарпатська область · ДАЗкО</option><option value="dachvo">Чернівецька область · ДАЧвО</option><option value="anrm">Національний архів Молдови · НАРМ</option><option value="rgia">Департамент Герольдії · РГІА</option><option value="agad">Головний архів давніх актів · Варшава</option><option value="ank">Національний архів · Краків</option><option value="oesta">Австрійський державний архів · Відень</option></select></label>
@@ -130,13 +149,13 @@
   <img src="desk-magnifier.webp" alt="" width="900" height="600" draggable="false">
   <span class="magnifier-handle"></span>
  </div>
- <footer><p><strong id="totalStat">43 526</strong> записів · <strong id="archivesStat">19</strong> архівів</p><button data-dialog="sources">Джерела каталогу</button><button data-dialog="about">Як працювати з книгою</button></footer>
+ <footer><p><strong id="totalStat">—</strong> записів · <strong id="archivesStat">—</strong> архівів</p><a href="./arkhivy/">Довідник архівів</a><button data-dialog="sources">Джерела каталогу</button><button data-dialog="about">Як працювати з книгою</button></footer>
  </div>
 </main>
 <dialog id="infoDialog" aria-labelledby="dialogTitle"><div class="dialog-head"><div><span class="tiny-label">КНИГА РОДОВОЇ ПАМ’ЯТІ</span><h2 id="dialogTitle"></h2></div><button id="closeDialog" class="icon-button" aria-label="Закрити вікно"><svg><use href="#i-close"/></svg></button></div><div id="dialogBody"></div></dialog>
 <section id="analyticsNotice" class="analytics-notice" aria-labelledby="analyticsTitle" hidden>
  <h2 id="analyticsTitle" tabindex="-1">Аналітика відвідувань</h2>
- <p>За вашою згодою Google Analytics збирає статистику відвідувань і використовує аналітичні файли cookie. Змінити вибір можна в розділі «Про проєкт».</p>
+ <p>За вашою згодою Google Analytics збирає статистику відвідувань і використовує аналітичні файли cookie. Вибір можна змінити в налаштуваннях аналітики.</p>
  <p><a href="https://policies.google.com/technologies/partner-sites?hl=uk" target="_blank" rel="noopener noreferrer">Як Google використовує ці дані</a></p>
  <div class="analytics-actions">
   <button type="button" data-analytics-choice="deny">Відхилити</button>
@@ -145,6 +164,6 @@
 </section>
 <div id="toast" class="toast" role="status"></div>
 <noscript><p class="noscript">Для пошуку увімкніть виконання сценаріїв у браузері.</p></noscript>
-<script type="module" src="app.js?v=catalog-20261208-v3-analytics"></script>
+<script type="module" src="app.js?v=search-20261209"></script>
 <script type="module" src="analytics.js"></script>
 </body></html>

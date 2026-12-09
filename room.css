@@ -383,6 +383,7 @@ body:not(.room-open) :is(.room-scene,.room-entrance button) { touch-action: pinc
   z-index: 2;
   top: clamp(32px,9vh,118px);
   left: clamp(26px,7vw,145px);
+  max-width: min(620px, 60vw);
   color: var(--room-ink);
   text-shadow: 0 2px 18px #080c07;
 }
@@ -392,6 +393,23 @@ body:not(.room-open) :is(.room-scene,.room-entrance button) { touch-action: pinc
   margin: 0 0 14px;
 }
 .room-heading p { margin: 0; max-width: 360px; color: var(--room-muted); font-size: .98rem; line-height: 1.55; }
+.room-research-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 15px;
+  margin-top: 7px;
+}
+.room-research-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
+  color: var(--room-ink);
+  font-size: .86rem;
+  text-decoration: underline;
+  text-underline-offset: .23em;
+  pointer-events: auto;
+}
+.room-research-links a:hover { color: #fff6dc; }
 .room-entrance {
   position: absolute;
   z-index: 4;
@@ -445,7 +463,7 @@ body:not(.room-open) :is(.room-scene,.room-entrance button) { touch-action: pinc
   margin-bottom: 12px;
   color: var(--room-ink);
 }
-.reading-heading h1 {
+.reading-heading h2 {
   margin: 0;
   outline: 0;
   font: 600 clamp(2rem, 3.3vw, 3.15rem)/1 var(--serif);
@@ -1063,7 +1081,7 @@ body:not(.room-open) :is(.room-scene,.room-entrance button) { touch-action: pinc
   border-top-color: #c5ac7547;
   font-size: .875rem;
 }
-.reading-room footer button { color: var(--room-ink); font-size: .875rem; }
+.reading-room footer :is(a, button) { color: var(--room-ink); font-size: .875rem; }
 .reading-room .index-page { touch-action: pan-y pinch-zoom; }
 .reading-room :is(button, a) { touch-action: manipulation; }
 .reading-room .book.is-dragging { cursor: grabbing; user-select: none; }
@@ -1115,14 +1133,16 @@ body:not(.room-open) :is(.room-scene,.room-entrance button) { touch-action: pinc
   .room-header-actions { gap: 5px; }
   .room-header-actions button { padding-inline: 7px; }
   .room-header-actions button span { display: none; }
-  .room-heading { top: clamp(29px,8vh,77px); left: 5%; right: 5%; text-align: center; }
-  .room-heading h1 { font-size: clamp(2.5rem,11vw,4.3rem); margin-bottom: 8px; }
+  .room-heading { top: clamp(22px,5vh,55px); left: 5%; right: 5%; max-width: none; text-align: center; }
+  .room-heading h1 { font-size: clamp(2rem,8vw,3.5rem); margin-bottom: 8px; }
   .room-heading p { margin-inline: auto; max-width: 275px; font-size: .9rem; }
+  .room-research-links { justify-content: center; gap: 0 12px; }
+  .room-research-links a { min-height: 37px; font-size: .8rem; }
   .room-entrance { bottom: max(24px,env(safe-area-inset-bottom)); }
   .room-entrance p { margin-top: 8px; font-size: .79rem; }
   .reading-room { padding-top: 18px; }
   .reading-heading { margin-bottom: 12px; gap: 10px; }
-  .reading-heading h1 { font-size: clamp(1.8rem,8vw,2.7rem); }
+  .reading-heading h2 { font-size: clamp(1.8rem,8vw,2.7rem); }
   .close-book { padding-inline: 7px; font-size: .75rem; }
   .close-book svg { width: 13px; height: 13px; }
   .reading-room .search-input input { font-size: 1rem; }
@@ -1170,7 +1190,7 @@ body:not(.room-open) :is(.room-scene,.room-entrance button) { touch-action: pinc
   .brand > span { font-size: 1.48rem; }
   .site-header .nav-link { font-size: .7rem; }
   .room-header-actions button { gap: 5px; padding-inline: 6px; }
-  .reading-heading h1 { min-width: 0; font-size: 1.6rem; overflow-wrap: anywhere; }
+  .reading-heading h2 { min-width: 0; font-size: 1.6rem; overflow-wrap: anywhere; }
   .close-book { gap: 5px; padding-inline: 6px; }
   .reading-room .data-filters label { min-width: 0; }
 }
@@ -1181,38 +1201,4 @@ body:not(.room-open) :is(.room-scene,.room-entrance button) { touch-action: pinc
   .room-heading h1 { font-size: 3.15rem; }
   .room-entrance { bottom: 16px; }
   .closed-ledger { width: min(26%, 285px); }
-}
-
-.analytics-notice {
-  position: fixed;
-  z-index: 28;
-  right: max(12px, env(safe-area-inset-right));
-  bottom: max(12px, env(safe-area-inset-bottom));
-  width: min(400px, calc(100% - 24px));
-  padding: 16px;
-  color: #f5edd8;
-  background: #223428;
-  border: 1px solid #a68b59;
-  box-shadow: 0 8px 24px #0007;
-  font-size: .875rem;
-}
-.analytics-notice h2 { margin: 0 0 6px; font: 600 1.5rem/1.1 var(--serif); }
-.analytics-notice p { margin: 0 0 9px; line-height: 1.5; }
-.analytics-actions { display: flex; flex-wrap: wrap; gap: 8px; }
-.analytics-actions button {
-  flex: 1 1 auto;
-  min-height: 44px;
-  padding: 6px 10px;
-  border: 1px solid #a68b59;
-  background: transparent;
-  color: inherit;
-}
-.analytics-actions button:hover { background: #374d39; }
-.analytics-settings {
-  padding: 0;
-  color: inherit;
-  background: none;
-  border: 0;
-  text-decoration: underline;
-  text-underline-offset: .2em;
 }
