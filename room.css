@@ -410,6 +410,15 @@ body:not(.room-open) :is(.room-scene,.room-entrance button) { touch-action: pinc
   pointer-events: auto;
 }
 .room-research-links a:hover { color: #fff6dc; }
+.room-research-links .research-cabinet,
+.reading-room footer .research-cabinet {
+  display: inline-flex;
+  align-items: center;
+  gap: .38em;
+  color: #ebd29a;
+  text-underline-offset: .23em;
+}
+.research-cabinet span { font-size: .85em; }
 .room-entrance {
   position: absolute;
   z-index: 4;
@@ -1080,6 +1089,7 @@ body:not(.room-open) :is(.room-scene,.room-entrance button) { touch-action: pinc
   color: var(--room-muted);
   border-top-color: #c5ac7547;
   font-size: .875rem;
+  gap: 9px 18px;
 }
 .reading-room footer :is(a, button) { color: var(--room-ink); font-size: .875rem; }
 .reading-room .index-page { touch-action: pan-y pinch-zoom; }

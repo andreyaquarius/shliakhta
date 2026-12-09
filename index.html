@@ -13,13 +13,22 @@
 <meta property="og:description" content="Архівні справи української шляхти й дворян. Пошук за прізвищем, родовідні книги, архівні описи та скани.">
 <meta property="og:image" content="https://shliakhta.trekerrodu.com.ua/genealogist-study.webp">
 <meta property="og:image:alt" content="Кімната генеалога з книгою на столі">
-<link rel="icon" href="emblem.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png" sizes="512x512">
 <link rel="preload" as="image" href="genealogist-study.webp" media="(min-width: 661px)">
 <link rel="preload" as="image" href="genealogist-study-mobile.webp" media="(max-width: 660px)">
 <link rel="stylesheet" href="style.css?v=vienna-catalogue">
-<link rel="stylesheet" href="room.css?v=search-20261209">
+<link rel="stylesheet" href="room.css?v=research-cabinet-20261209">
 <link rel="stylesheet" href="analytics.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Шляхта","url":"https://shliakhta.trekerrodu.com.ua/","inLanguage":"uk"}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Шляхта",
+  "alternateName": ["Шляхта України", "shliakhta.trekerrodu.com.ua"],
+  "url": "https://shliakhta.trekerrodu.com.ua/",
+  "inLanguage": "uk"
+}
+</script>
 </head>
 <body>
 <svg class="icon-defs" aria-hidden="true"><defs>
@@ -68,11 +77,12 @@
   <div class="room-heading">
    <h1 id="roomTitle">Каталог справ шляхти й дворянства</h1>
    <p>Пошук родів за прізвищем, архівні описи та цифрові копії справ.</p>
-   <nav class="room-research-links" aria-label="Довідник дослідника">
+   <nav class="room-research-links" aria-label="Довідник і кабінет генеалога">
     <a href="./shliakhta/">Про шляхту</a>
     <a href="./dvorianske-pokhodzhennia/">Дворянське походження</a>
     <a href="./poshuk-za-prizvyshchem/">Як шукати рід</a>
     <a href="./arkhivy/">Архівні фонди</a>
+    <a class="research-cabinet" href="https://trekerrodu.com.ua/" target="_blank" rel="noopener" aria-label="Кабінет генеалога — Трекер Роду, у новій вкладці">Кабінет генеалога <span aria-hidden="true">↗</span></a>
    </nav>
   </div>
   <div class="room-entrance"><button id="openRoomButton" type="button" aria-controls="readingRoom"><svg aria-hidden="true"><use href="#i-book"/></svg>Відкрити книгу</button><p>Натисніть на обкладинку або прокрутіть униз</p></div>
@@ -149,7 +159,13 @@
   <img src="desk-magnifier.webp" alt="" width="900" height="600" draggable="false">
   <span class="magnifier-handle"></span>
  </div>
- <footer><p><strong id="totalStat">—</strong> записів · <strong id="archivesStat">—</strong> архівів</p><a href="./arkhivy/">Довідник архівів</a><button data-dialog="sources">Джерела каталогу</button><button data-dialog="about">Як працювати з книгою</button></footer>
+ <footer>
+  <p><strong id="totalStat">—</strong> записів · <strong id="archivesStat">—</strong> архівів</p>
+  <a href="./arkhivy/">Довідник архівів</a>
+  <button data-dialog="sources">Джерела каталогу</button>
+  <button data-dialog="about">Як працювати з книгою</button>
+  <a class="research-cabinet" href="https://trekerrodu.com.ua/" target="_blank" rel="noopener" aria-label="Кабінет генеалога — Трекер Роду, у новій вкладці">Кабінет генеалога <span aria-hidden="true">↗</span></a>
+ </footer>
  </div>
 </main>
 <dialog id="infoDialog" aria-labelledby="dialogTitle"><div class="dialog-head"><div><span class="tiny-label">КНИГА РОДОВОЇ ПАМ’ЯТІ</span><h2 id="dialogTitle"></h2></div><button id="closeDialog" class="icon-button" aria-label="Закрити вікно"><svg><use href="#i-close"/></svg></button></div><div id="dialogBody"></div></dialog>
