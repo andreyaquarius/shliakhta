@@ -14,11 +14,11 @@ const archives = {
  dadono:{short:'ДАДоО',name:'Державний архів Донецької області',region:'Донеччина',fund:'Слов’янська повітова дворянська опіка',fundNames:{'252':'Проводир дворянства Бахмутського повіту','253':'Бахмутська дворянська опіка'},fond:'254',fondLabel:'ФОНДИ 252–254',url:'https://web.archive.org/web/20220707171831id_/https://old-dn.archives.gov.ua/fondy/spis_fondf_ukr.htm',note:'Повістки про складання дворянських списків, журнали дворянських опік, справи про дворянську гідність, спадщину та опіку над маєтками.'},
  dalo:{short:'ДАЛО',name:'Державний архів Львівської області',region:'Львівщина',fund:'Справи про шляхетське походження',fundNames:{'2':'Магістрат королівського столичного міста Львова','21':'Державний архів у Львові Міністерства віросповідань та освіти','26':'Університет ім. Яна Казимира у Львові','350':'Дирекція поліції у Львові'},fond:'21',fondLabel:'ФОНДИ 2, 21, 26 І 350',url:'https://e.archivelviv.gov.ua/',note:'Архівні запити щодо походження, справа про графський титул та листування про дворянське походження.'},
  dazko:{short:'ДАЗкО',name:'Державний архів Закарпатської області',region:'Закарпаття',fund:'Наджупан Ужанської жупи, м. Ужгород',fond:'4',url:'https://dazo.gov.ua/ua/opysy-sprav',note:'Документи Ужанської жупи про прийняття до дворянського стану та складання списків дворян.'},
- dachvo:{short:'ДАЧвО',name:'Державний архів Чернівецької області',region:'Буковина',fund:'Буковинська окружна управа',fond:'1',url:'https://cv.archives.gov.ua/opusu/opusu2.html',note:'Прохання й рішення про визнання дворянського та боярського походження.'},
+ dachvo:{short:'ДАЧвО',name:'Державний архів Чернівецької області',region:'Буковина',fund:'Буковинська окружна управа',fundNames:{'2':'Виконавчий комітет Буковинського сейму','1023':'Колекція документів, зібраних Чернівецьким окружним архівом'},fond:'1',fondLabel:'ФОНДИ 1, 2 І 1023',url:'https://cv.archives.gov.ua/opusu/opusu2.html',note:'Прохання, свідоцтва, реєстри й грамоти про дворянське та боярське походження на Буковині.'},
  dakherson:{short:'ДАХО (Херсон)',name:'Державний архів Херсонської області',region:'Херсонська губернія',fund:'Херсонське губернське дворянське депутатське зібрання',fond:'254',url:'https://kherson.archives.gov.ua/wp-content/uploads/2019/10/ReestrKhers.pdf',note:'Опис 1 містить документи про дворянські роди, грамоти та справи зібрання.'},
  cdiak:{short:'ЦДІАК',name:'Центральний державний історичний архів України, м. Київ',region:'Київ',fund:'Колекція документів Київської археографічної комісії',fundNames:{'127':'Київська духовна консисторія','481':'Київська центральна комісія для ревізії дій дворянських депутатських зібрань','1045':'Рівненський та Новоград-Волинський деканати','1709':'Харківське намісницьке правління','1918':'Валківська дворянська опіка','1920':'Ізюмська дворянська опіка','1923':'Чугуївська дворянська опіка'},fond:'220',fondLabel:'ДВОРЯНСЬКІ СПРАВИ ТА ПОКАЖЧИКИ',url:'https://cdiak.archives.gov.ua/e-directory.php',note:'Докази дворянського походження, рішення ревізійної комісії, справи дворянських опік та списки дворян Харківського намісництва.'},
  cdial:{short:'ЦДІАЛ',name:'Центральний державний історичний архів України, м. Львів',region:'Галичина',fund:'Галицьке намісництво',fundNames:{'9':'Львівський гродський суд','10':'Львівський земський суд','131':'Колекція грамот на пергаменті','134':'Колекція документів про шляхетські маєтки','165':'Крайовий комітет, м. Львів','166':'Крайова табуля, м. Львів','181':'Лянцкоронські, графи','358':'Андрей Шептицький','575':'Становий комітет, м. Львів','793':'Командування Люблянського військового округу','836':'Третери'},fond:'146',fondLabel:'ФОНДИ 9, 10, 131, 134, 146, 165, 166, 181, 358, 575, 793, 836',url:'https://archium.tsdial.archives.gov.ua/',note:'Справи про підтвердження шляхетства, грамоти, родовідні матеріали та покажчики шляхетських прав.'},
- anrm:{short:'НАРМ',name:'Національний архів Республіки Молдова',region:'Бессарабія',fund:'Бессарабське дворянське депутатське зібрання',fond:'88',url:'https://arhiva.gov.md/inventarele-fondul-nr-88-adunarea-deputatilor-nobilimii-din-gubernia-basarabia-1811-1917/',note:'Відібрані справи про походження родів, зарахування до бессарабського дворянства та родовідні книги.'},
+ anrm:{short:'НАРМ',name:'Національний архів Республіки Молдова',region:'Бессарабія',fund:'Бессарабське дворянське депутатське зібрання',fond:'88',url:'https://arhiva.gov.md/inventarele-fondul-nr-88-adunarea-deputatilor-nobilimii-din-gubernia-basarabia-1811-1917/',note:'Повний опис 2 фонду 88 і окремі справи з опису 1. Родовідні книги, іменні справи та документи дворянського зібрання.'},
  daark:{short:'ДААРК',name:'Державний архів в Автономній Республіці Крим',region:'Таврійська губернія',fund:'Таврійське дворянське депутатське зібрання',fond:'49',url:'https://db.archives.gov.ua/metric-books/?arch_id=11',status:'Частина справ у каталозі',note:"У каталозі 79 справ з опису 1 фонду 49."},
  rgia:{short:'РГІА',name:'Російський державний історичний архів',fund:'Департамент Герольдії Правительствуючого Сенату',fond:'1343',url:'https://fgurgia.ru/search',note:'Іменні справи з описів 16–37, родовідні книги з опису 51, абеткові покажчики й матеріали ревізій дворянства з описів 45 та 56–58.'},
  agad:{short:'АГАД',name:'Головний архів давніх актів у Варшаві',region:'Польща',fund:'Герольдія Королівства Польського',fundNames:{'1':'Збірка пергаментних документів','2':'Збірка паперових документів','4':'Коронна метрика','388':'Збірка Александра Чоловського','399':'Акти осіб і родин','448':'Архів Павловських'},fondLabel:'ШЛЯХЕТСЬКІ СПРАВИ ТА ГРАМОТИ',url:'https://www.agad.gov.pl/inwentarze/hero219x.xml',note:'Записи Коронної метрики про надання й підтвердження шляхетства, матеріали Герольдії та родові документи.'},
@@ -178,7 +178,9 @@ function caseMarkup(r){
  const [firstWord,...rest]=r.name.split(' ');
  const splitName=hasName&&r.kind==='personal';
  const heading=splitName?firstWord:r.name;
- const subtitle=splitName?(rest.join(' ')||'Справа про дворянське походження'):'';
+ const moldovanInventory=r.archive==='anrm'&&r.fond==='88'&&['1','2'].includes(r.opis);
+ const defaultSubtitle=moldovanInventory?'':'Справа про дворянське походження';
+ const subtitle=splitName?(rest.join(' ')||defaultSubtitle):'';
  const description=r.title&&r.title!==r.name?r.title:'';
  const compact=r.name.length+description.length>120;
  const caseKind=r.entry?'Архівний запис':hasName?kindLabels[r.kind]:'Архівна справа';
@@ -188,17 +190,19 @@ function caseMarkup(r){
   : `<dl class="case-metadata"><div><dt>ФОНД</dt><dd>${esc(r.fond)}</dd></div><div><dt>ОПИС</dt><dd>${esc(r.opis)}</dd></div><div><dt>СПРАВА</dt><dd>${esc(r.number)}</dd></div></dl>`;
  const archiveCopy=r.digital_sources?.[0];
  const containingFilm=r.familysearch_films?.[0];
+ const filmLabel=r.digital_copy_partial?'Фрагмент справи на плівці FamilySearch':'Плівка зі справою у FamilySearch';
  const access=archiveAccess(r);
  const savedDescription=r.archive_scope==='inventory'&&r.inventory_scan?.startsWith('https://web.archive.org/web/')
   ?r.inventory_scan:null;
+ const linkedDescription=savedDescription||(moldovanInventory?r.inventory_scan:null);
  const descriptionLinks=savedDescription
   ? documentLink(savedDescription,icon('book')+inventoryScanLabel(savedDescription),'source-link')+
     documentLink(access.url,access.label,'archive-description-link')
   : documentLink(access.url,icon('book')+access.label,'source-link')+
     (r.inventory_scan?documentLink(r.inventory_scan,inventoryScanLabel(r.inventory_scan),'archive-description-link'):'');
  const links=archiveCopy||containingFilm
-  ? documentLink(archiveCopy||containingFilm,icon('book')+(containingFilm&&!archiveCopy?'Плівка зі справою у FamilySearch':scanLabel(archiveCopy,r)),'source-link')+
-    documentLink(savedDescription||access.url,savedDescription?inventoryScanLabel(savedDescription):access.label,'archive-description-link')
+  ? documentLink(archiveCopy||containingFilm,icon('book')+(containingFilm&&!archiveCopy?filmLabel:scanLabel(archiveCopy,r)),'source-link')+
+    documentLink(linkedDescription||access.url,linkedDescription?inventoryScanLabel(linkedDescription):access.label,'archive-description-link')
   : descriptionLinks;
  return `<div class="running-head case-running"><span>${esc((r.region||a.region).toLocaleUpperCase('uk-UA'))} · ${r.signature?esc(a.short):`ФОНД ${esc(r.fond)}`}</span><button class="save-case ${saved.has(r.id)?'saved':''}" id="saveCase" aria-label="${saved.has(r.id)?'Видалити із закладок':'Зберегти у закладки'}" aria-pressed="${saved.has(r.id)}" title="Зберегти справу">${icon('mark')}</button></div>
  <div class="case-reading${compact?' case-reading-compact':''}">
@@ -263,7 +267,7 @@ function toggleSaved(){savedOnly=!savedOnly;filterRecords();}
 const openDialog=(title,body)=>{$('dialogTitle').textContent=title;$('dialogBody').innerHTML=body;if(!$('infoDialog').open)$('infoDialog').showModal();};
 function showInfo(type){
  if(type==='archives'){
-  openDialog('Архіви та фонди',`<div class="coverage-note"><strong>Поточне покриття: ${format(records.length)} записів із ${new Set(records.map(r=>r.archive)).size} архівів.</strong><br>Оновлено 1 грудня 2026 року.</div><div class="archive-cards">${Object.entries(archives).map(([id,a])=>`<article class="archive-card"><div class="archive-kicker">${esc(a.short)} · ${esc(a.fondLabel||`ФОНД ${a.fond}`)}</div><h3>${esc(a.fund)}</h3><p><strong>${esc(a.name)}</strong></p><p class="filter-badge">${records.some(r=>r.archive===id)?format(records.filter(r=>r.archive===id).length)+' записів у книзі':esc(a.status)}</p><p>${esc(a.note)}</p>${records.some(r=>r.archive===id)?`<button data-archive="${id}">Переглянути справи</button>`:''}<a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">Офіційне джерело</a>${id==='daho'?'<p><a href="https://archives.kh.gov.ua/?page_id=17942" target="_blank" rel="noopener noreferrer">Іменний покажчик архіву</a></p>':''}</article>`).join('')}</div>`);
+  openDialog('Архіви та фонди',`<div class="coverage-note"><strong>Поточне покриття: ${format(records.length)} записів із ${new Set(records.map(r=>r.archive)).size} архівів.</strong><br>Оновлено 7 грудня 2026 року.</div><div class="archive-cards">${Object.entries(archives).map(([id,a])=>`<article class="archive-card"><div class="archive-kicker">${esc(a.short)} · ${esc(a.fondLabel||`ФОНД ${a.fond}`)}</div><h3>${esc(a.fund)}</h3><p><strong>${esc(a.name)}</strong></p><p class="filter-badge">${records.some(r=>r.archive===id)?format(records.filter(r=>r.archive===id).length)+' записів у книзі':esc(a.status)}</p><p>${esc(a.note)}</p>${records.some(r=>r.archive===id)?`<button data-archive="${id}">Переглянути справи</button>`:''}<a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">Офіційне джерело</a>${id==='daho'?'<p><a href="https://archives.kh.gov.ua/?page_id=17942" target="_blank" rel="noopener noreferrer">Іменний покажчик архіву</a></p>':''}</article>`).join('')}</div>`);
  } else if(type==='sources'){
   openDialog('Джерела каталогу',`<div class="dialog-prose">
    <p>У каталозі ${format(records.length)} записів. У картці справи можна відкрити архівний опис і, за наявності, цифрову копію. Усі посилання конкретної картки зібрано в розділі «Джерела справи».</p>
@@ -495,7 +499,12 @@ $('previousCase').onclick=()=>turn(-1);$('nextCase').onclick=()=>turn(1);
 function caseSourcesMarkup(r){
  const access=archiveAccess(r);
  const copyLinks=(r.digital_sources||[]).map((url,i)=>`<li>${documentLink(url,scanLabel(url,r)+(r.digital_sources.length>1?' · '+(i+1):''))}</li>`);
- const filmLinks=(r.familysearch_films||[]).map(url=>`<li>${documentLink(url,'Плівка '+url.split('/').at(-1)+' у FamilySearch')}</li>`);
+ const filmLinks=(r.familysearch_films||[]).map(url=>{
+  const label='Плівка '+url.split('/').at(-1)+' у FamilySearch';
+  return `<li>${documentLink(url,label)}${r.digital_copy_partial?' · фрагмент справи':''}</li>`;
+ });
+ const inventoryPage=r.archive==='anrm'&&r.fond==='88'&&['1','2'].includes(r.opis)&&r.source_page
+  ?` · сторінка ${format(r.source_page)} у PDF`:'';
  const variants=(r.source_variants||[]).map(variant=>{
   const details=[variant.dates,variant.leaves?`${format(variant.leaves)} арк.`:null].filter(Boolean);
   if(!variant.title&&!variant.source&&!details.length)return '';
@@ -507,7 +516,7 @@ function caseSourcesMarkup(r){
  return `<div class="dialog-prose"><p>${documentLink(access.url,access.label)}</p>
  ${access.notice?`<p>${esc(access.notice)} Для запиту вкажіть шифр <strong>${esc(r.signature)}</strong>.</p>
  <p>${documentLink(r.source,'Спробувати відкрити запис в AIS')}</p>`:''}
- ${r.inventory_scan?`<p>${documentLink(r.inventory_scan,inventoryScanLabel(r.inventory_scan))}</p>`:''}
+ ${r.inventory_scan?`<p>${documentLink(r.inventory_scan,inventoryScanLabel(r.inventory_scan))}${inventoryPage}</p>`:''}
  ${variants.length?`<h3>Інші відомості за тим самим шифром</h3><ul>${variants.join('')}</ul>`:''}
  ${r.parallel_locations?.length?`<h3>Інші записи цього акта</h3><ul>${r.parallel_locations.map(location=>`<li>${esc(location)}</li>`).join('')}</ul>`:''}
  ${copyLinks.length?`<h3>Цифрові копії</h3><ul>${copyLinks.join('')}</ul>`:''}
@@ -714,7 +723,7 @@ window.addEventListener('hashchange',()=>{
 });
 async function init(){
  try{
-  const response=await fetch('catalog.json?v=cdial-165-3-first-files-20261202');
+  const response=await fetch('catalog.json?v=catalog-20261208-v3');
   if(!response.ok)throw new Error('catalog');
   records=await response.json();
   for(const record of records){
