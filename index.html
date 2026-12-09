@@ -4,11 +4,12 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Шляхта — книга родової пам’яті</title>
 <meta name="description" content="Іменні справи шляхти та дворянства. Пошук за прізвищем, архівні шифри та першоджерела у цифровій книзі родової пам’яті.">
+<link rel="canonical" href="https://shliakhta.trekerrodu.com.ua/">
 <link rel="icon" href="emblem.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="genealogist-study.webp" media="(min-width: 661px)">
 <link rel="preload" as="image" href="genealogist-study-mobile.webp" media="(max-width: 660px)">
 <link rel="stylesheet" href="style.css?v=vienna-catalogue">
-<link rel="stylesheet" href="room.css?v=magnifier-handle">
+<link rel="stylesheet" href="room.css?v=analytics">
 </head>
 <body>
 <svg class="icon-defs" aria-hidden="true"><defs>
@@ -133,7 +134,17 @@
  </div>
 </main>
 <dialog id="infoDialog" aria-labelledby="dialogTitle"><div class="dialog-head"><div><span class="tiny-label">КНИГА РОДОВОЇ ПАМ’ЯТІ</span><h2 id="dialogTitle"></h2></div><button id="closeDialog" class="icon-button" aria-label="Закрити вікно"><svg><use href="#i-close"/></svg></button></div><div id="dialogBody"></div></dialog>
+<section id="analyticsNotice" class="analytics-notice" aria-labelledby="analyticsTitle" hidden>
+ <h2 id="analyticsTitle" tabindex="-1">Аналітика відвідувань</h2>
+ <p>За вашою згодою Google Analytics збирає статистику відвідувань і використовує аналітичні файли cookie. Змінити вибір можна в розділі «Про проєкт».</p>
+ <p><a href="https://policies.google.com/technologies/partner-sites?hl=uk" target="_blank" rel="noopener noreferrer">Як Google використовує ці дані</a></p>
+ <div class="analytics-actions">
+  <button type="button" data-analytics-choice="deny">Відхилити</button>
+  <button type="button" data-analytics-choice="allow">Дозволити аналітику</button>
+ </div>
+</section>
 <div id="toast" class="toast" role="status"></div>
 <noscript><p class="noscript">Для пошуку увімкніть виконання сценаріїв у браузері.</p></noscript>
-<script type="module" src="app.js?v=catalog-20261208-v3"></script>
+<script type="module" src="app.js?v=catalog-20261208-v3-analytics"></script>
+<script type="module" src="analytics.js"></script>
 </body></html>
